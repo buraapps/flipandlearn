@@ -1304,6 +1304,7 @@ ${privacyWebsiteXDefault}
     'de/blog/buchstaben-lernen-kinder/',
     'ro/blog/invatarea-alfabetului-copii/',
     'hu/blog/betuk-tanulasa-gyerekeknek/',
+    'ro/blog/engleza-pentru-copii/',
   ].map(slug => `  <url>
     <loc>${SITE}/${slug}</loc>
     <lastmod>${today}</lastmod>
