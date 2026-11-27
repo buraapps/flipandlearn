@@ -1302,6 +1302,7 @@ ${privacyWebsiteXDefault}
     'es/blog/apps-gratis-para-ninos/',
     'en/blog/alphabet-games-for-kids/',
     'de/blog/buchstaben-lernen-kinder/',
+    'ro/blog/invatarea-alfabetului-copii/',
   ].map(slug => `  <url>
     <loc>${SITE}/${slug}</loc>
     <lastmod>${today}</lastmod>
