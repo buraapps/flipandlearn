@@ -490,6 +490,103 @@ With `hidden`, the homepages go from "More apps" and two cards to ABC's direct l
 card if ABC is visible, and to no family block if it is hidden. A later relaunch stamps
 today's date on the 32 sitemap URLs.
 
+## Price record: where a price appears in site copy
+
+A checklist for a price change. It records where prices are; it is not a source of truth for
+what they should be. Last compiled 2026-11-27 on branch `blog/overnight-2026-11-28`.
+
+**How this list was made.** Every git-tracked text file (269 of 672 tracked files; images,
+PDFs, fonts and video were not searched, nor were untracked files) was searched for: `€` and
+`&euro;`; `$`, `£` next to a digit; the codes EUR, USD, GBP, HUF, RON, CHF, PLN, CZK; a number
+followed by lei, Ft, zł, Kč, kr, лв, грн, руб, ₽, ₺, TL, ¥, 円, ₩ or 원; the JSON-LD keys
+`"price"` and `priceCurrency`; the string key `price.full`; and, as a second pass, any number
+ending in `.99`/`,99`/`.49`/`.90` that has no currency symbol beside it (this is what found the
+Arabic "2,99 يورو"). 84 files matched. Hits that are not prices were dropped: regex groups
+(`$1`) in `build-locales.js`, base64 image data in `flipandlearn_promo.html`, SVG path numbers,
+and the Russian word "рубашек". A price written out in words, or one inside an image or PDF,
+would not have been found.
+
+To re-run the core of it:
+
+```bash
+git grep -lIE '€|[0-9] ?(lei|Ft)([^a-z]|$)|\$[0-9]|"price"|يورو' -- ':!*.svg'
+```
+
+### 1. The Words unlock (€2.99, one purchase, all languages, all 21 categories)
+
+Generated pages: change the source, then run `node build-locales.js`.
+
+| Where | What | Pages affected |
+|---|---|---|
+| `index.html`, `T` table, key `price.full` | The price card. 27 locales `2,99 €`; en, ja, ko `€2.99`; tr `€2,99` | 31 homepages |
+| `index.html`, `T` table, key `price.free` | The free card: `0 €` (27 locales), `€0` (en, tr, ja, ko) | 31 homepages |
+| `index.html`, `T` table, keys `faq.a3`, `faq.a4`, `faq.a5` | The price inside three FAQ answers, per locale. **Arabic writes it without the symbol: "2,99 يورو"**, so a search for `€` misses it | 31 homepages (visible FAQ and the FAQPage JSON-LD built from the same strings) |
+| `index.html`, markup: `data-i18n="price.free"`, `data-i18n="price.full"`, and the three `faq.a*` paragraphs | The English defaults of the keys above | `/` |
+| `index.html`, `MobileApplication` JSON-LD, `offers` | `"price": "0"` and `"price": "2.99"`, `priceCurrency` EUR. Note the dot: JSON-LD is not localized | 31 homepages |
+
+Hand-written pages: edit each file.
+
+| File | Occurrences |
+|---|---|
+| `en/learn-english/index.html` | JSON-LD offers `"0"` and `"2.99"` EUR; `€2.99` in the FAQ JSON-LD and the visible FAQ |
+| `de/englisch-lernen-app/index.html` | JSON-LD offers `"0"` and `"2.99"` EUR; `2,99 €` four times (two FAQ answers, each in JSON-LD and visible) |
+| `en/blog/index.html` | `€2.99`, end CTA |
+| `de/blog/index.html` | `2,99 €`, end CTA |
+| `ro/blog/index.html` | `2,99 €`, end CTA |
+| `hu/blog/index.html` | `2,99 €-s`, end CTA |
+| `es/blog/index.html` | `2,99&nbsp;€`, end CTA |
+| `de/blog/kostenlose-kinderspiele/index.html` | `2,99 €` three times |
+| `de/blog/englisch-lernen-kinder/index.html` | `2,99 €` once |
+| `de/blog/kinder-apps-ohne-werbung/index.html` | `2,99 €` four times (table row, app section, FAQ JSON-LD, visible FAQ) |
+| `ro/blog/aplicatii-gratuite-copii/index.html` | `2,99 €` once |
+| `ro/blog/engleza-pentru-copii/index.html` | `2,99 €` four times (table row, app section, FAQ JSON-LD, visible FAQ) |
+| `hu/blog/ingyenes-gyerekjatekok/index.html` | `2,99 €-s` once |
+| `hu/blog/angol-tanulas-gyerekeknek/index.html` | `2,99 €-s` four times (table row, app section, FAQ JSON-LD, visible FAQ) |
+| `es/blog/apps-gratis-para-ninos/index.html` | `2,99 €` / `2,99&nbsp;€` four times (FAQ JSON-LD, list, closing paragraph, visible FAQ). Some use `&nbsp;`, so search for `2,99` rather than `2,99 €` |
+| `flipandlearn_promo.html` | "Full version €2.99 one-time" (`.price-note`). Not in the sitemap |
+
+The two English blog articles (`en/blog/best-free-matching-games-kids/`,
+`en/blog/matching-card-games-for-kids/`) describe the unlock as "a single one-time purchase"
+without a figure. They need no price edit, but they do describe the model.
+
+### 2. Local App Store prices of the Words unlock
+
+Read from the Romanian and Hungarian App Store pages on 2026-11-27 (in-app purchase "Unlock
+Everything"). Apple sets these per storefront; they can move without the euro price changing.
+
+| File | Price | Occurrences |
+|---|---|---|
+| `ro/blog/engleza-pentru-copii/index.html` | `14,99 lei` | 2 (comparison table row, app section) |
+| `hu/blog/angol-tanulas-gyerekeknek/index.html` | `1490 Ft` | 2 (comparison table row, app section) |
+
+### 3. Flip & Learn ABC and Flip & Learn 123: free, no figure in the copy
+
+| Where | What |
+|---|---|
+| `abc/index.html` and the 30 `/<loc>/abc/index.html`, `MobileApplication` JSON-LD | `"price": "0"`, `priceCurrency` EUR. Written by `appJsonLd()` in `build-locales.js`; documented under "ABC: structured data" above |
+| `abc-strings.js` (`abc.chip.free`, `abc.chip.iap`, `abc.meta.desc`, `abc.safe.iap.*`, `abc.parents.p2`), `123-strings.js`, `family-strings.js` (`family.facts`, `family.num.facts`) | "Free", "No in-app purchases" in words. No number, but these change if either app ever gets a price |
+| The four ABC blog articles (`en/blog/alphabet-games-for-kids/`, `de/blog/buchstaben-lernen-kinder/`, `ro/blog/invatarea-alfabetului-copii/`, `hu/blog/betuk-tanulasa-gyerekeknek/`) | ABC described as free with no in-app purchases, in the comparison table, the app section and the FAQ (JSON-LD and visible) |
+
+### 4. Other apps' prices quoted in blog articles
+
+These are competitors' store prices on the date each article states. They go stale on their
+own schedule, not ours; re-check them whenever an article's "checked on" date is refreshed.
+
+| File | Prices quoted | Checked on |
+|---|---|---|
+| `de/blog/kinder-apps-ohne-werbung/index.html` | Sago Mini School 7,99 € to 59,99 €; Fiete KidsKlub 7,99 € / 39,99 €; ANTON Plus 7,99 € to 49,99 €; Kleiner Fuchs Tierarzt 4,99 € (App Store), 3,99 € (Google Play) | 2 Nov 2026 |
+| `de/blog/buchstaben-lernen-kinder/index.html` | ANTON-Plus 7,99 € to 49,99 €; LetraKid full version 4,99 € (twice) | 27 Nov 2026 |
+| `es/blog/apps-gratis-para-ninos/index.html` | "Hazte Premium" 6,99 €; subscriptions 8,99 € to 89,99 € | 13 Nov 2026 |
+| `en/blog/alphabet-games-for-kids/index.html` | Endless Alphabet $8.99 (twice) | 27 Nov 2026 |
+| `ro/blog/invatarea-alfabetului-copii/index.html` | LetraKid full version 19,99 lei (twice) | 27 Nov 2026 |
+| `ro/blog/engleza-pentru-copii/index.html` | Lingokids subscriptions 34,99 to 439,99 lei (twice) | 27 Nov 2026 |
+| `hu/blog/angol-tanulas-gyerekeknek/index.html` | Lingokids 2690 Ft to 16 490 Ft (twice) | 27 Nov 2026 |
+
+### 5. Not site copy
+
+`SEO-AUDIT-2026-07-05.md` mentions prices in its findings; it is a dated audit, not a page.
+The store listings themselves (fastlane metadata in the app repos) are outside this repo.
+
 ## How to add a new site locale
 
 1. **Translate.** Add a complete locale entry to the `T` dictionary inside
