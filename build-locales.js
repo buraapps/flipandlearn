@@ -1305,6 +1305,7 @@ ${privacyWebsiteXDefault}
     'ro/blog/invatarea-alfabetului-copii/',
     'hu/blog/betuk-tanulasa-gyerekeknek/',
     'ro/blog/engleza-pentru-copii/',
+    'hu/blog/angol-tanulas-gyerekeknek/',
   ].map(slug => `  <url>
     <loc>${SITE}/${slug}</loc>
     <lastmod>${today}</lastmod>
