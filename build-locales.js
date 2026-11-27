@@ -1300,6 +1300,7 @@ ${privacyWebsiteXDefault}
     'de/blog/kinder-apps-ohne-werbung/',
     'hu/blog/ingyenes-gyerekjatekok/',
     'es/blog/apps-gratis-para-ninos/',
+    'en/blog/alphabet-games-for-kids/',
   ].map(slug => `  <url>
     <loc>${SITE}/${slug}</loc>
     <lastmod>${today}</lastmod>
