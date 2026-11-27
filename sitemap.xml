@@ -4768,6 +4768,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://flipandlearn.app/de/blog/buchstaben-lernen-kinder/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://flipandlearn.app/en/blog/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -4775,7 +4781,7 @@
   </url>
   <url>
     <loc>https://flipandlearn.app/de/blog/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
