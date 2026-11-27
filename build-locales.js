@@ -1303,6 +1303,7 @@ ${privacyWebsiteXDefault}
     'en/blog/alphabet-games-for-kids/',
     'de/blog/buchstaben-lernen-kinder/',
     'ro/blog/invatarea-alfabetului-copii/',
+    'hu/blog/betuk-tanulasa-gyerekeknek/',
   ].map(slug => `  <url>
     <loc>${SITE}/${slug}</loc>
     <lastmod>${today}</lastmod>

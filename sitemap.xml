@@ -4780,6 +4780,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://flipandlearn.app/hu/blog/betuk-tanulasa-gyerekeknek/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://flipandlearn.app/en/blog/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -4799,7 +4805,7 @@
   </url>
   <url>
     <loc>https://flipandlearn.app/hu/blog/</loc>
-    <lastmod>2026-09-08</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
