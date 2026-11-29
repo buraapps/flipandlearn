@@ -116,19 +116,19 @@ consent-gated Google Ads loader, the cookie banner (CSS, markup, controller), th
 picker. If any of those cannot be found in `index.html`, the build stops.
 
 The templates keep permanent marker pairs (`STORE_META`, `HREFLANG`, `CONSENT_HEAD`, `LANG`,
-`CTA`, `CONSENT_BODY`, and on the ABC template `JSONLD`; `PRINTABLES_BEGIN` and `PRINTABLES_END`
+`CTA`, `CONSENT_BODY`, `JSONLD`; `PRINTABLES_BEGIN` and `PRINTABLES_END`
 mark the block a locale without a printables hub loses). The build replaces what is between them. Never delete a marker:
 because a template is also the English output, a block that is empty in one state would
 otherwise be lost.
 
 `state` is each app's launch gate, one of three values (any other value stops the build).
-ABC is `launched` (since 2026-11-08, FLI-672); 123 is at `preview`:
+ABC is `launched` (since 2026-11-08, FLI-672); 123 is `launched` (since 2026-11-29):
 
 | `state` | Landing pages and privacy page | Store badges, `apple-itunes-app` meta | `sitemap.xml` | Family links to the app |
 |---|---|---|---|---|
 | `hidden` | `noindex`, "Coming soon" | none | not listed | none: no page on the site links to it |
 | `preview` | as `hidden` | none | not listed | shown |
-| `launched` | `index,follow` | badges with the app's per-locale `ct=` / `utm_campaign=` tag (`web-abc-de`), the meta, and the JSON-LD block on an app that has one (ABC) | 31 landing pages plus the privacy page | shown |
+| `launched` | `index,follow` | badges with the app's per-locale `ct=` / `utm_campaign=` tag (`web-abc-de`), the meta, and the JSON-LD block on an app that has one (both) | 31 landing pages plus the privacy page | shown |
 
 `preview` deliberately links to the page of a not-yet-released app from live pages. This
 reverses the old rule "nothing may link to `/abc/` before launch"; the page itself stays
@@ -271,8 +271,8 @@ Each ABC page carries one schema.org `MobileApplication` block between `<!-- ABC
   https://flipandlearn.app). No rating, no audience, no age fields (the ABC rule: no age claim).
 - Built with `JSON.stringify` from an object, `<` escaped as `<`, so no locale's text can break
   the JSON or close the `<script>`.
-- Only an app with a `jsonLd` entry in `APPS` gets the block (123 has none, so its template needs
-  no marker). Check: the JSON-LD lines in step 4 of Runbook 1, then paste one page into the
+- Only an app with a `jsonLd` entry in `APPS` gets the block. 123 has one too, with its own marker
+  pair, `num.meta.desc` and `/123/og-image.png`. Check: the JSON-LD lines in step 4 of Runbook 1, then paste one page into the
   Rich Results Test (https://search.google.com/test/rich-results).
 
 ### ABC: intro clip (carousel page 3)
@@ -453,6 +453,7 @@ Run in `/Volumes/Data/BuraApps/web`, from a tree with no change to any generated
    grep -l 'ct=web-123' 123/index.html */123/index.html | wc -l            # 31
    grep -l 'utm_campaign%3Dweb-123' 123/index.html */123/index.html | wc -l   # 31
    grep -l 'apple-itunes-app" content="app-id=6826912900"' 123/index.html */123/index.html | wc -l  # 31
+   grep -l 'application/ld+json' 123/index.html */123/index.html | wc -l  # 31: JSON-LD on every page
    grep -o 'name="robots" content="[^"]*"' 123/privacy.html                # index,follow
    git diff sitemap.xml | grep -c '^+    <loc>'                             # 32
    git diff sitemap.xml | grep -c '^+    <loc>.*/123/'                        # 32
@@ -483,7 +484,7 @@ Google drops them only once it has recrawled them.
 
 | To | Effect | `sitemap:` line | Files changed (`git diff --name-only -- . ':!.gitignore'`) |
 |---|---|---|---|
-| `preview` | Keeps the family links. Removes indexing, badges, the meta and the sitemap entries; "Coming soon" returns | `0 new, 0 touched, 32 removed` | 34: 31 123 pages, `123/privacy.html`, `sitemap.xml`, `build-locales.js`. Each is byte-identical to before the launch |
+| `preview` | Keeps the family links. Removes indexing, badges, the meta and the sitemap entries; "Coming soon" returns | `0 new, 0 touched, 32 removed` | 34: 31 123 pages, `123/privacy.html`, `sitemap.xml`, `build-locales.js`. `123/privacy.html` and `sitemap.xml` are byte-identical to before the launch. The 31 123 pages are not: the JSON-LD comment and the empty marker pair `<!-- NUM:JSONLD -->` / `<!-- /NUM:JSONLD -->` stay, and so does the 60px badge CSS (`.dl-badges img{display:block;height:60px;inline-size:auto}`). `build-locales.js` keeps `APPS.num.jsonLd` |
 | `hidden` | Also removes every link to the app from the site | `0 new, 0 touched, 32 removed` | 96: the 34 above, 31 homepages, 31 pages of ABC |
 
 With `hidden`, the homepages go from "More apps" and two cards to ABC's direct link and one
@@ -563,7 +564,7 @@ Everything"). Apple sets these per storefront; they can move without the euro pr
 
 | Where | What |
 |---|---|
-| `abc/index.html` and the 30 `/<loc>/abc/index.html`, `MobileApplication` JSON-LD | `"price": "0"`, `priceCurrency` EUR. Written by `appJsonLd()` in `build-locales.js`; documented under "ABC: structured data" above |
+| `abc/index.html`, `123/index.html` and the 30 `/<loc>/` pages of each, `MobileApplication` JSON-LD | `"price": "0"`, `priceCurrency` EUR. Written by `appJsonLd()` in `build-locales.js`; documented under "ABC: structured data" above |
 | `abc-strings.js` (`abc.chip.free`, `abc.chip.iap`, `abc.meta.desc`, `abc.safe.iap.*`, `abc.parents.p2`), `123-strings.js`, `family-strings.js` (`family.facts`, `family.num.facts`) | "Free", "No in-app purchases" in words. No number, but these change if either app ever gets a price |
 | The four ABC blog articles (`en/blog/alphabet-games-for-kids/`, `de/blog/buchstaben-lernen-kinder/`, `ro/blog/invatarea-alfabetului-copii/`, `hu/blog/betuk-tanulasa-gyerekeknek/`) | ABC described as free with no in-app purchases, in the comparison table, the app section and the FAQ (JSON-LD and visible) |
 

@@ -6018,6 +6018,1184 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/abc/"/>
   </url>
   <url>
+    <loc>https://flipandlearn.app/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/de/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/fr/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/es/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/it/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/pt/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/ro/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/hu/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/pl/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/nl/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/ru/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/uk/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/bg/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/tr/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/cs/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/sk/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/hr/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/sl/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/el/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/sv/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/da/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/no/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/fi/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/lt/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/lv/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/et/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/sq/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/sr/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/ja/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/ko/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/ar/123/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flipandlearn.app/123/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://flipandlearn.app/de/123/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://flipandlearn.app/fr/123/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://flipandlearn.app/es/123/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://flipandlearn.app/it/123/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://flipandlearn.app/pt/123/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://flipandlearn.app/ro/123/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://flipandlearn.app/hu/123/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://flipandlearn.app/pl/123/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://flipandlearn.app/nl/123/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flipandlearn.app/ru/123/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://flipandlearn.app/uk/123/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://flipandlearn.app/bg/123/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://flipandlearn.app/tr/123/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://flipandlearn.app/cs/123/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://flipandlearn.app/sk/123/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://flipandlearn.app/hr/123/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://flipandlearn.app/sl/123/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://flipandlearn.app/el/123/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://flipandlearn.app/sv/123/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://flipandlearn.app/da/123/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://flipandlearn.app/no/123/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://flipandlearn.app/fi/123/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://flipandlearn.app/lt/123/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://flipandlearn.app/lv/123/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://flipandlearn.app/et/123/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://flipandlearn.app/sq/123/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://flipandlearn.app/sr/123/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://flipandlearn.app/ja/123/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://flipandlearn.app/ko/123/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flipandlearn.app/ar/123/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flipandlearn.app/123/"/>
+  </url>
+  <url>
     <loc>https://flipandlearn.app/en/printables/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -6340,6 +7518,12 @@
   <url>
     <loc>https://flipandlearn.app/abc/privacy.html</loc>
     <lastmod>2026-11-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/123/privacy.html</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

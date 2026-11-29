@@ -164,7 +164,7 @@ const APPS = {
     },
   },
   num: {
-    state: 'preview',
+    state: 'launched',
     name: 'Flip &amp; Learn 123',
     segment: '123',
     marker: 'NUM',
@@ -193,6 +193,11 @@ const APPS = {
     // 18 without Portuguese. Any other page reuses the English screenshots.
     menuLocales: new Set(['en', 'de', 'es', 'fr', 'it', 'ro', 'hu', 'tr', 'sl', 'nl', 'bg', 'uk', 'ru',
       'pl', 'cs', 'sk', 'hr']),
+    // As for ABC: filled only once launched. inLanguage: num.hero.sub's seven spoken languages.
+    jsonLd: {
+      image: '/123/og-image.png',          // 1200×630
+      inLanguage: ['en', 'de', 'es', 'fr', 'ro', 'hu', 'it'],
+    },
   },
 };
 const APP_LIST = Object.values(APPS);
