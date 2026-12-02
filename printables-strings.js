@@ -16,8 +16,10 @@
  *   - The trademark rule applies to every string here: see the banned-term test in
  *     tests/printables.test.js. German uses Merkspiel only.
  *   - Age range on worksheet pages is 4 to 7, as on the hubs.
- *   - EN and DE are the pilot. RO and ES are filled but not yet in use, and need a native
- *     speaker's review before any RO or ES page is published.
+ *   - EN, DE and ES are live (ES since batch 2, Dec 2026). The ES strings and the ES per-sheet
+ *     copy shipped as a draft without a native speaker's review, by decision; plain and
+ *     literal, tú as on the ES hub. RO is filled but not in use and still needs a native
+ *     speaker's review before any RO page is published.
  *
  * Per-sheet copy does not live here. It goes in the sheet's "copy" slot in
  * printables/sheets.json as { intro, tracingTips, activityIdeas: [...] }.

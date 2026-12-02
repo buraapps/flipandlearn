@@ -5,7 +5,8 @@
  *   node build-printables.js
  *     Normal mode. Writes pages only for sheets with published:true in
  *     printables/sheets.json. build-locales.js calls this too, so published pages fall
- *     under the drift check. Refuses to build a published page whose copy slot is empty.
+ *     under the drift check. Refuses to build a published page whose copy slot is empty,
+ *     or one marked "picturesIdentical": false that has no "cta" override of its own.
  *
  *   node build-printables.js --preview --locales=en,de --categories=animals,numbers
  *     Writes the chosen pages under _preview/ (noindex,nofollow) with a contact sheet at
@@ -96,6 +97,21 @@ function hasCopy(entry) {
     && Array.isArray(c.activityIdeas) && c.activityIdeas.length > 0 && c.activityIdeas.every(filled);
 }
 
+// The closing call to action. The shared ctaHeading/ctaText describe the sheet's two
+// pictures as an identical pair, which is false on a sheet marked "picturesIdentical": false
+// (the cloud sheets, and the number sheets: a digit and apples). Such an entry carries its own
+// "cta": { "heading", "text" } in sheets.json; {app} in the text is filled as usual.
+function hasOwnCta(entry) {
+  const c = entry.cta;
+  return !!c && typeof c === 'object'
+    && typeof c.heading === 'string' && c.heading.trim() !== ''
+    && typeof c.text === 'string' && c.text.trim() !== '';
+}
+
+function ctaFor(entry, str) {
+  return hasOwnCta(entry) ? entry.cta : { heading: str.ctaHeading, text: str.ctaText };
+}
+
 function cut(html, re, what, locale) {
   const m = re.exec(html);
   if (!m) throw new Error(`printables: cannot find ${what} in the ${locale} hub`);
@@ -136,6 +152,9 @@ function planPages(registry, { mode, locales = LOCALE_ORDER, categories = CATEGO
         if (!entry.published) continue;
         if (!hasCopy(entry)) {
           throw new Error(`printables: ${row.id}/${locale} is published but its copy slot is empty or incomplete. Refusing to build.`);
+        }
+        if (entry.picturesIdentical === false && !hasOwnCta(entry)) {
+          throw new Error(`printables: ${row.id}/${locale} is marked picturesIdentical:false but has no cta override, so it would claim two identical pictures. Refusing to build.`);
         }
       } else if (!locales.includes(locale) || !categories.includes(row.category)) {
         continue;
@@ -331,8 +350,8 @@ ${renderCopy(entry, str, preview)}
   </section>
 ${siblingSection}
   <section class="final-cta" aria-labelledby="cta-h2">
-    <h2 id="cta-h2">${esc(str.ctaHeading)}</h2>
-    <p>${esc(fill(str.ctaText, v))}</p>
+    <h2 id="cta-h2">${esc(ctaFor(entry, str).heading)}</h2>
+    <p>${esc(fill(ctaFor(entry, str).text, v))}</p>
     ${badges}
     ${chrome.support}
   </section>
@@ -513,6 +532,8 @@ module.exports = {
   buildPreview,
   printableSheetSitemapEntries,
   hasCopy,
+  hasOwnCta,
+  ctaFor,
   copyWordCount,
   renderCopyReview,
 };

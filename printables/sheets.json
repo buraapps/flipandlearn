@@ -61,8 +61,16 @@
           "Cat"
         ],
         "slug": "gato-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Arriba hay dos gatos iguales, sentados, con bigotes y una cola larga. Entre los dos hay un signo igual. Debajo están las palabras GATO en español y CAT en inglés, en letras grandes para repasar. Las dos palabras tienen las letras A y T, y CAT tiene una letra menos.",
+          "tracingTips": "La G se hace en un solo trazo: empieza en el punto de arriba a la derecha, da la vuelta y termina con una línea corta hacia dentro. En la T, el trazo 1 es el palo vertical, que empieza en el centro de arriba, y el trazo 2 es la línea de arriba, de izquierda a derecha. La A tiene tres trazos y la O uno solo. La C de CAT también es un solo trazo.",
+          "activityIdeas": [
+            "Colorea los dos gatos con los mismos colores, para que sean una pareja.",
+            "Busca la A y la T en las dos palabras.",
+            "Di gato y cat por turnos: primero tú y luego tu hijo."
+          ]
+        }
       }
     }
   },
@@ -128,8 +136,16 @@
           "Dog"
         ],
         "slug": "perro-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Dos perros iguales, con orejas caídas, collar y una mancha alrededor de un ojo, esperan los colores. Debajo están PERRO en español y DOG en inglés. PERRO tiene cinco letras y una doble R, y DOG tiene tres. Las dos palabras tienen la letra O.",
+          "tracingTips": "La P tiene dos trazos: primero el palo y luego la curva. La E tiene cuatro trazos: el palo y tres líneas. Las dos R de PERRO tienen tres trazos cada una, y la pierna de la R es el trazo 3, que sale del centro. En DOG, la D tiene dos trazos, y la O y la G se hacen sin levantar el lápiz.",
+          "activityIdeas": [
+            "Ponle un nombre a cada perro y escríbelo debajo, si tu hijo quiere.",
+            "Cuenta las letras de PERRO y de DOG.",
+            "Ladra como un perro y luego di perro y dog."
+          ]
+        }
       }
     }
   },
@@ -195,8 +211,16 @@
           "Rabbit"
         ],
         "slug": "conejo-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Arriba hay dos conejos iguales, con orejas muy largas, dos dientes grandes y una cola redonda. Debajo están CONEJO en español y RABBIT en inglés. Las dos palabras tienen seis letras, pero no tienen ninguna letra en común.",
+          "tracingTips": "La J de CONEJO es un solo trazo: baja recta y al final hace una curva hacia la izquierda. La N tiene tres trazos, así que el lápiz se levanta dos veces. En RABBIT hay dos B seguidas, cada una con tres trazos: el palo, la curva de arriba y la curva de abajo. La T empieza por el palo vertical, que es el trazo 1.",
+          "activityIdeas": [
+            "Colorea los conejos de blanco, gris o marrón.",
+            "Busca la doble B en RABBIT.",
+            "Salta tres veces como un conejo."
+          ]
+        }
       }
     }
   },
@@ -262,8 +286,16 @@
           "Duck"
         ],
         "slug": "pato-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Dos patos iguales, con pico, un ala y patas, están uno al lado del otro, con un signo igual en medio. Debajo están PATO en español y DUCK en inglés. Las dos palabras tienen cuatro letras y ninguna letra en común.",
+          "tracingTips": "La P tiene dos trazos y la A tres: la línea inclinada de la izquierda, la de la derecha y la línea del medio. En la T, el palo vertical es el trazo 1. En DUCK, la U es un solo trazo: baja, da la vuelta por abajo y sube. La K tiene dos trazos: el palo y una línea que va hasta el palo y vuelve a salir.",
+          "activityIdeas": [
+            "Colorea el pico y las patas de naranja.",
+            "Busca en un libro otros animales que viven cerca del agua.",
+            "Compara PATO y DUCK y di cuál empieza por P."
+          ]
+        }
       }
     }
   },
@@ -329,8 +361,16 @@
           "Pig"
         ],
         "slug": "cerdo-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Arriba hay dos cerdos iguales, con orejas, un hocico con dos agujeros y un cuerpo redondo. Debajo están CERDO en español y PIG en inglés. CERDO tiene cinco letras y PIG solo tres.",
+          "tracingTips": "CERDO tiene letras de un trazo y letras de varios trazos: la C y la O se hacen sin levantar el lápiz, la E tiene cuatro trazos, la R tres y la D dos. En PIG, la P tiene dos trazos, la I uno y la G uno, que termina con una línea corta hacia dentro.",
+          "activityIdeas": [
+            "Colorea los cerdos de rosa.",
+            "Cuenta las letras de CERDO y de PIG.",
+            "Haz el sonido de un cerdo y luego di cerdo y pig."
+          ]
+        }
       }
     }
   },
@@ -347,8 +387,16 @@
           "Apfel"
         ],
         "slug": "apple-coloring-page",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Two identical apples, each with a stem and a single leaf, sit side by side with an equals sign between them. Below them are the German word APFEL and the English word APPLE in large outline capitals. The two words start with the same two letters, A and P, and both also contain an L and an E, only in a different order.",
+          "tracingTips": "A takes three strokes: the left slant from the top, then the right slant, then the crossbar. P has two, the stem first and then the bowl. APPLE has two P's in a row, so the same two strokes come twice. F in APFEL has three strokes, like an E without its bottom bar. L is a single stroke, straight down and then across.",
+          "activityIdeas": [
+            "Cut an apple in half across the middle and look at the seeds inside.",
+            "Point to each A and P and say whether it belongs to APPLE, APFEL or both.",
+            "Color one apple red and the other green, then name both colors."
+          ]
+        }
       },
       "de": {
         "pdf": "/printables/flipandlearn_fruits_01_apfel_apple.pdf",
@@ -358,8 +406,16 @@
           "Apple"
         ],
         "slug": "apfel-ausmalbild",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Zwei gleiche Äpfel mit Stiel und je einem Blatt stehen nebeneinander, dazwischen ein Gleichheitszeichen. Darunter folgen APFEL in der deutschen und APPLE in der englischen Zeile. Beide Wörter fangen gleich an, mit A und P, und auch L und E kommen in beiden vor, nur in anderer Reihenfolge.",
+          "tracingTips": "Das A entsteht in drei Zügen: zuerst die linke Schräge von der Spitze nach unten, dann die rechte, zum Schluss der Querstrich. Das P hat zwei Züge, den senkrechten Strich und den Bogen. In APPLE folgen zwei P direkt aufeinander. Das F in APFEL hat drei Züge, es sieht aus wie ein E ohne unteren Strich. Das L ist ein einziger Zug: nach unten und dann nach rechts.",
+          "activityIdeas": [
+            "Einen Apfel quer aufschneiden und gemeinsam die Kerne ansehen.",
+            "Bei jedem A und P zeigen, ob es zu APFEL, zu APPLE oder zu beiden gehört.",
+            "Einen Apfel rot und einen grün ausmalen und beide Farben benennen."
+          ]
+        }
       },
       "ro": {
         "pdf": "/printables/ro-de/flipandlearn_fructe_01_mar_apfel.pdf",
@@ -380,8 +436,16 @@
           "Apple"
         ],
         "slug": "manzana-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Dos manzanas iguales, con rabito y una hoja, están una al lado de la otra, con un signo igual en medio. Debajo están MANZANA en español y APPLE en inglés. MANZANA tiene siete letras, con tres A, y APPLE tiene cinco.",
+          "tracingTips": "La A aparece tres veces en MANZANA. Cada A tiene tres trazos: la línea inclinada de la izquierda, la de la derecha y la línea del medio. La Z es un solo trazo: arriba, la diagonal y abajo. La M tiene tres trazos, y el del medio es una V que baja y vuelve a subir. En APPLE hay dos P seguidas, cada una con dos trazos.",
+          "activityIdeas": [
+            "Corta una manzana por la mitad, de lado, y mira las semillas.",
+            "Cuenta las A de MANZANA.",
+            "Colorea una manzana roja y otra verde."
+          ]
+        }
       }
     }
   },
@@ -398,8 +462,16 @@
           "Birne"
         ],
         "slug": "pear-coloring-page",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "This sheet shows two identical pears, wide at the bottom and narrow at the top, each with a stem and a leaf. An equals sign between them marks the pair. Under the pictures are BIRNE, the German word for pear, and PEAR in English. The German word has five letters and the English one four, and they share two letters: R and E.",
+          "tracingTips": "B has three strokes: the stem, then the top bowl, then the bottom bowl. N also has three, and the numbers show where the pencil lifts: down the left side, back to the top for the slant, then down the right side from the top. R in both words gets its leg as stroke 3, starting from the middle. E needs four strokes in each word.",
+          "activityIdeas": [
+            "Hold a real pear and an apple with eyes closed and guess which is which by shape.",
+            "Count the letters in BIRNE and PEAR and say which word is longer.",
+            "Draw a third pear on the back of the sheet and give it a leaf."
+          ]
+        }
       },
       "de": {
         "pdf": "/printables/flipandlearn_fruits_02_birne_pear.pdf",
@@ -409,8 +481,16 @@
           "Pear"
         ],
         "slug": "birne-ausmalbild",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Oben auf dem Blatt stehen zwei gleiche Birnen, unten bauchig und oben schmal, jede mit Stiel und Blatt. Ein Gleichheitszeichen verbindet die beiden. Darunter stehen BIRNE und PEAR in großen Umrissbuchstaben. Das deutsche Wort hat fünf Buchstaben, das englische vier, und gemeinsam haben sie das R und das E.",
+          "tracingTips": "Das B hat drei Züge: den senkrechten Strich, den oberen Bogen und den unteren Bogen. Beim N zeigen die Ziffern 1, 2 und 3, wo der Stift neu ansetzt: links nach unten, dann von oben die Schräge, dann rechts von oben nach unten. Beim R kommt das Bein als dritter Zug aus der Mitte. Das E braucht in beiden Wörtern vier Züge.",
+          "activityIdeas": [
+            "Eine echte Birne und einen Apfel mit geschlossenen Augen ertasten und raten, was was ist.",
+            "Die Buchstaben von BIRNE und PEAR zählen und vergleichen.",
+            "Auf der Rückseite eine dritte Birne mit Blatt malen."
+          ]
+        }
       },
       "ro": {
         "pdf": "/printables/ro-de/flipandlearn_fructe_02_para_birne.pdf",
@@ -431,8 +511,16 @@
           "Pear"
         ],
         "slug": "pera-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Arriba hay dos peras iguales, anchas abajo y estrechas arriba, cada una con rabito y hoja. Debajo están PERA en español y PEAR en inglés. Las dos palabras tienen las mismas cuatro letras: P, E, R y A. Solo cambia el orden de las dos últimas.",
+          "tracingTips": "Las dos palabras empiezan igual: la P con dos trazos y la E con cuatro. Después vienen la R, con tres trazos, y la A, también con tres. En la R, el trazo 3 es la pierna, que sale del centro y baja hacia la derecha. En la A, el trazo 3 es la línea del medio.",
+          "activityIdeas": [
+            "Escribe PERA y PEAR en dos papeles y cambia el orden de las dos últimas letras.",
+            "Toca una pera y una manzana con los ojos cerrados y adivina cuál es cuál.",
+            "Dibuja una tercera pera en la parte de atrás de la ficha."
+          ]
+        }
       }
     }
   },
@@ -449,8 +537,16 @@
           "Kirsche"
         ],
         "slug": "cherry-coloring-page",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Each picture shows two cherries hanging from stems that meet at a single leaf, and the two pictures are the same. Below them are KIRSCHE in German and CHERRY in English, both in big outline capitals. Both words contain C, H, E and R. With seven and six letters, they are among the longer words in the fruit set.",
+          "tracingTips": "K has two strokes: the stem, then a second line that starts at the top right, runs in to the stem and back out to the bottom. H has three, with the crossbar last. CHERRY has two R's in a row, and its Y takes two strokes: stroke 1 runs from the top left through the middle to the bottom, and stroke 2 comes from the top right to meet it. S and C are single curves from their numbered dot.",
+          "activityIdeas": [
+            "Count the cherries in both pictures together.",
+            "Find the letters that KIRSCHE and CHERRY share and trace them in the same color.",
+            "Talk about which fruits have a stone inside, like the cherry."
+          ]
+        }
       },
       "de": {
         "pdf": "/printables/flipandlearn_fruits_03_kirsche_cherry.pdf",
@@ -460,8 +556,16 @@
           "Cherry"
         ],
         "slug": "kirsche-ausmalbild",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Auf jedem Bild hängen zwei Kirschen an Stielen, die oben an einem Blatt zusammenlaufen. Beide Bilder sind gleich. Unten stehen KIRSCHE und CHERRY in großen Umrissbuchstaben. In beiden Wörtern stecken C, H, E und R, und mit sieben und sechs Buchstaben gehören sie zu den längeren Wörtern bei den Obst-Blättern.",
+          "tracingTips": "Das K hat zwei Züge: erst der senkrechte Strich, dann eine Linie, die oben rechts beginnt, zum Strich hinführt und nach unten rechts wieder hinausgeht. Beim H kommt der Querstrich zuletzt. In CHERRY folgen zwei R aufeinander, und das Y hat zwei Züge: von links oben durch die Mitte nach unten, dann von rechts oben zur Mitte. S und C sind jeweils ein einziger Bogen.",
+          "activityIdeas": [
+            "Die Kirschen auf beiden Bildern zusammen zählen.",
+            "Die gemeinsamen Buchstaben von KIRSCHE und CHERRY in derselben Farbe nachspuren.",
+            "Darüber sprechen, welche Früchte einen Kern haben, so wie die Kirsche."
+          ]
+        }
       },
       "ro": {
         "pdf": "/printables/ro-de/flipandlearn_fructe_03_cireasa_kirsche.pdf",
@@ -482,8 +586,16 @@
           "Cherry"
         ],
         "slug": "cereza-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "En cada dibujo hay dos cerezas que cuelgan de dos rabitos unidos arriba, junto a una hoja. Los dos dibujos son iguales. Debajo están CEREZA en español y CHERRY en inglés. Las dos palabras tienen seis letras y empiezan por C.",
+          "tracingTips": "La C es un solo trazo que empieza en el punto de arriba a la derecha. CEREZA tiene dos E, cada una con cuatro trazos, y una Z de un solo trazo. En CHERRY, la H tiene tres trazos, con la línea del medio al final, y la Y tiene dos: el primero baja desde arriba a la izquierda, pasa por el centro y llega abajo, y el segundo va desde arriba a la derecha hasta el centro.",
+          "activityIdeas": [
+            "Cuenta las cerezas de los dos dibujos.",
+            "Busca las letras que tienen CEREZA y CHERRY en común.",
+            "Habla de qué frutas tienen hueso, como la cereza."
+          ]
+        }
       }
     }
   },
@@ -500,8 +612,16 @@
           "Zitrone"
         ],
         "slug": "lemon-coloring-page",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Two identical lemons, each with a short stem and one long leaf, are ready to color. Yellow is the obvious choice, but any crayon works. Under the pictures are ZITRONE in German and LEMON in English. ZITRONE has seven letters and LEMON five, and in both words an O comes right before an N.",
+          "tracingTips": "Z is one continuous line: across the top, a long slant, and across the bottom. T is drawn in an order worth pointing out: stroke 1 is the stem, starting from the middle of the top, and stroke 2 is the bar from left to right. M has three strokes, and its middle stroke is a V that goes down and back up. O starts at the top and goes all the way around without lifting.",
+          "activityIdeas": [
+            "Smell a real lemon and look for other yellow things in the room.",
+            "Spot the O and the N in both words.",
+            "Color the two leaves in two different greens and compare them."
+          ]
+        }
       },
       "de": {
         "pdf": "/printables/flipandlearn_fruits_04_zitrone_lemon.pdf",
@@ -511,8 +631,16 @@
           "Lemon"
         ],
         "slug": "zitrone-ausmalbild",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Zwei gleiche Zitronen mit kurzem Stiel und einem langen Blatt warten auf Farbe. Gelb liegt nahe, aber jede Farbe ist erlaubt. Darunter stehen ZITRONE und LEMON. ZITRONE hat sieben Buchstaben, LEMON fünf, und in beiden Wörtern steht das O direkt vor dem N.",
+          "tracingTips": "Das Z ist ein einziger Zug: oben quer, lange Schräge, unten quer. Beim T ist die Reihenfolge auf diesem Blatt so: Zug 1 ist der senkrechte Strich, der oben in der Mitte beginnt, Zug 2 der Querbalken von links nach rechts. Das M hat drei Züge, und der mittlere ist ein V, das nach unten und wieder hinauf führt. Das O beginnt oben und wird ohne Absetzen geschlossen.",
+          "activityIdeas": [
+            "An einer echten Zitrone riechen und weitere gelbe Dinge im Zimmer suchen.",
+            "Das O und das N in beiden Wörtern finden.",
+            "Die Blätter in zwei verschiedenen Grüntönen ausmalen und vergleichen."
+          ]
+        }
       },
       "ro": {
         "pdf": "/printables/ro-de/flipandlearn_fructe_04_lamaie_zitrone.pdf",
@@ -533,8 +661,16 @@
           "Lemon"
         ],
         "slug": "limon-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Dos limones iguales, con un rabito corto y una hoja larga, esperan los colores. Debajo están LIMÓN en español y LEMON en inglés. Las dos palabras tienen cinco letras, empiezan por L y terminan con O y N.",
+          "tracingTips": "En LIMÓN hay una tilde sobre la O, y en la ficha la tilde tiene su propio número: primero se hace la O, que es el trazo 1, y después la tilde, que es el trazo 2, de arriba hacia abajo. La M tiene tres trazos y la N también. En LEMON no hay tilde, así que la O se hace en un solo trazo.",
+          "activityIdeas": [
+            "Huele un limón de verdad y busca otras cosas amarillas en casa.",
+            "Compara LIMÓN y LEMON y busca la letra que cambia.",
+            "Colorea la hoja con dos verdes distintos."
+          ]
+        }
       }
     }
   },
@@ -551,8 +687,16 @@
           "Traube"
         ],
         "slug": "grape-coloring-page",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Here the picture is a whole bunch of grapes: ten round grapes in rows under a stem and a leaf, shown twice with an equals sign between. Each grape is its own small circle, so this picture takes a little longer to color. The words below are TRAUBE in German and GRAPE in English. Both contain R, A and E.",
+          "tracingTips": "U is a single stroke: down the left side, around the bottom and back up the right side, as the arrow shows. B has three strokes, the stem and then two bowls. G is also a single stroke, starting at the dot on the upper right and ending with a short line pointing inwards. T begins with its stem, and the bar comes second.",
+          "activityIdeas": [
+            "Count the ten grapes in one bunch, then color every second one purple.",
+            "Compare TRAUBE and GRAPE and find the three letters they share.",
+            "Color one bunch green and the other purple."
+          ]
+        }
       },
       "de": {
         "pdf": "/printables/flipandlearn_fruits_05_traube_grape.pdf",
@@ -562,8 +706,16 @@
           "Grape"
         ],
         "slug": "traube-ausmalbild",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Hier ist eine ganze Traube zu sehen: zehn runde Beeren in Reihen unter Stiel und Blatt, zweimal nebeneinander. Jede Beere ist ein eigener kleiner Kreis, das Ausmalen dauert also etwas länger. Darunter stehen TRAUBE und GRAPE. R, A und E kommen in beiden Wörtern vor.",
+          "tracingTips": "Das U entsteht in einem Zug: links hinunter, unten herum und rechts wieder hinauf, wie der Pfeil zeigt. Das B hat drei Züge, den Strich und zwei Bögen. Auch das G ist ein einziger Zug, der am Punkt oben rechts beginnt und mit einem kurzen Strich nach innen endet. Das T beginnt mit dem senkrechten Strich, der Querbalken kommt danach.",
+          "activityIdeas": [
+            "Die zehn Beeren einer Traube zählen und jede zweite lila ausmalen.",
+            "Die drei gemeinsamen Buchstaben von TRAUBE und GRAPE suchen.",
+            "Eine Traube grün und die andere blau ausmalen."
+          ]
+        }
       },
       "ro": {
         "pdf": "/printables/ro-de/flipandlearn_fructe_05_strugure_traube.pdf",
@@ -584,8 +736,16 @@
           "Grape"
         ],
         "slug": "uva-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "El dibujo es un racimo de uvas: diez uvas redondas en filas, debajo de un rabito y una hoja. Aparece dos veces, con un signo igual en medio. Cada uva es un círculo pequeño. Debajo están UVA en español y GRAPE en inglés. Las dos palabras tienen la letra A.",
+          "tracingTips": "UVA tiene tres letras, y dos de ellas son de un solo trazo: la U baja, da la vuelta y sube, y la V baja hasta la punta y vuelve a subir. La A tiene tres trazos. En GRAPE, la G es un solo trazo, la R tiene tres, la P dos y la E cuatro.",
+          "activityIdeas": [
+            "Cuenta las diez uvas de un racimo y colorea una sí y otra no.",
+            "Colorea un racimo de verde y el otro de morado.",
+            "Cuenta las letras de UVA y de GRAPE."
+          ]
+        }
       }
     }
   },
@@ -602,8 +762,16 @@
           "Karotte"
         ],
         "slug": "carrot-coloring-page",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "A carrot with a leafy top and three curved lines across it appears twice, side by side. Below are KAROTTE in German and CARROT in English, two words that look very much alike. Both have a double letter: KAROTTE has TT and CARROT has RR.",
+          "tracingTips": "T is worth a closer look, because KAROTTE has two of them in a row and CARROT ends with one. Stroke 1 is the stem, starting at the middle of the top, and stroke 2 is the bar across the top. R has three strokes, with the leg added last from the middle. K has two strokes: the stem, then one line that goes in to the stem and out again. O is one stroke all the way around.",
+          "activityIdeas": [
+            "Color the carrots orange and the leaves green, then find something else orange in the room.",
+            "Compare KAROTTE and CARROT letter by letter and spot the letters that match.",
+            "Count the curved lines on one carrot together."
+          ]
+        }
       },
       "de": {
         "pdf": "/printables/flipandlearn_vegetables_01_karotte_carrot.pdf",
@@ -613,8 +781,16 @@
           "Carrot"
         ],
         "slug": "karotte-ausmalbild",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Eine Karotte mit buschigem Grün und drei geschwungenen Linien ist zweimal abgebildet. Darunter stehen KAROTTE und CARROT, zwei Wörter, die sich auf dem Papier sehr ähneln. Beide haben einen doppelten Buchstaben: KAROTTE das TT, CARROT das RR.",
+          "tracingTips": "Beim T lohnt ein Blick auf die Ziffern: Zug 1 ist der senkrechte Strich aus der Mitte oben, Zug 2 der Balken darüber. In KAROTTE kommt das T gleich zweimal hintereinander, CARROT endet mit einem T. Das K hat zwei Züge, das R drei, wobei das Bein als letztes aus der Mitte kommt. Das O wird in einem Zug von oben herum gezogen.",
+          "activityIdeas": [
+            "Die Karotten orange und das Grün grün ausmalen, dann etwas Oranges im Zimmer suchen.",
+            "KAROTTE und CARROT Buchstabe für Buchstabe vergleichen.",
+            "Die geschwungenen Linien auf einer Karotte zählen."
+          ]
+        }
       },
       "ro": {
         "pdf": "/printables/ro-de/flipandlearn_legume_01_morcov_karotte.pdf",
@@ -635,8 +811,16 @@
           "Carrot"
         ],
         "slug": "zanahoria-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Una zanahoria con hojas arriba y tres líneas curvas aparece dos veces. Debajo están ZANAHORIA en español y CARROT en inglés. ZANAHORIA tiene nueve letras y es una de las palabras más largas de todas las fichas. CARROT tiene seis.",
+          "tracingTips": "Con nueve letras, puedes hacer una pausa a mitad de la palabra. La A aparece tres veces, cada una con tres trazos. La H tiene tres trazos, con la línea del medio al final. En CARROT, las dos R tienen tres trazos cada una, y la T empieza por el palo vertical, que es el trazo 1.",
+          "activityIdeas": [
+            "Colorea las zanahorias de naranja y las hojas de verde.",
+            "Cuenta las A de ZANAHORIA.",
+            "Busca algo naranja en la habitación."
+          ]
+        }
       }
     }
   },
@@ -653,8 +837,16 @@
           "Paprika"
         ],
         "slug": "pepper-coloring-page",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Two identical bell peppers with curly stems and lines running from top to bottom fill the top of this sheet. Red, yellow or green: the choice is yours. The tracing words are PAPRIKA in German and PEPPER in English, and both start with P.",
+          "tracingTips": "PEPPER has three P's and two E's, so the same strokes come again and again: P is the stem and then the bowl, and E is the stem and three bars. In PAPRIKA, A appears twice, each time with three strokes: left slant, right slant, crossbar. K has two strokes and R has three, with the leg last.",
+          "activityIdeas": [
+            "Count the P's in PEPPER and in PAPRIKA. Which word has more?",
+            "Color one pepper red and the other yellow, then say both color words.",
+            "Look at a real pepper cut in half and find the seeds."
+          ]
+        }
       },
       "de": {
         "pdf": "/printables/flipandlearn_vegetables_02_paprika_pepper.pdf",
@@ -664,8 +856,16 @@
           "Pepper"
         ],
         "slug": "paprika-ausmalbild",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Zwei gleiche Paprikaschoten mit geringeltem Stiel und Linien von oben nach unten füllen den oberen Teil des Blatts. Ob rot, gelb oder grün, entscheidet Ihr Kind. Darunter stehen PAPRIKA und PEPPER, und beide Wörter beginnen mit P.",
+          "tracingTips": "PEPPER enthält drei P und zwei E, hier wiederholen sich also dieselben Züge: beim P erst der Strich, dann der Bogen, beim E der Strich und drei Querstriche. In PAPRIKA steht das A zweimal, jeweils mit drei Zügen: linke Schräge, rechte Schräge, Querstrich. Das K hat zwei Züge, das R drei, mit dem Bein zuletzt.",
+          "activityIdeas": [
+            "Die P in PAPRIKA und in PEPPER zählen: Welches Wort hat mehr?",
+            "Eine Schote rot, die andere gelb ausmalen und beide Farben benennen.",
+            "Eine echte Paprika aufschneiden und die Kerne ansehen."
+          ]
+        }
       },
       "ro": {
         "pdf": "/printables/ro-de/flipandlearn_legume_02_ardei_paprika.pdf",
@@ -686,8 +886,16 @@
           "Pepper"
         ],
         "slug": "pimiento-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Dos pimientos iguales, con un rabito curvo y líneas de arriba abajo, ocupan la parte de arriba de la ficha. Pueden ser rojos, amarillos o verdes. Debajo están PIMIENTO en español y PEPPER en inglés. Las dos palabras empiezan por P.",
+          "tracingTips": "PIMIENTO tiene dos I, y cada I es una sola línea hacia abajo. La M tiene tres trazos, con una V en el medio, y la N también tiene tres. En PEPPER hay tres P y dos E: la P tiene dos trazos y la E cuatro, así que se repiten los mismos movimientos.",
+          "activityIdeas": [
+            "Colorea un pimiento de rojo y otro de amarillo.",
+            "Cuenta las P de PIMIENTO y de PEPPER.",
+            "Mira un pimiento cortado por la mitad y busca las semillas."
+          ]
+        }
       }
     }
   },
@@ -704,8 +912,16 @@
           "Zwiebel"
         ],
         "slug": "onion-coloring-page",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "The picture is a round onion with a short stem on top and thin lines that curve from the top down to the root, shown twice. Below are ZWIEBEL in German and ONION in English. ONION has two O's and two N's, with an I in the middle.",
+          "tracingTips": "W is a single stroke: down, up, down and up again, without lifting the pencil. Z is also one stroke: across, slant and across. In ZWIEBEL, B has three strokes, E has four, and L is one line down and across. ONION uses only three shapes: O in one stroke, N in three, and I in one.",
+          "activityIdeas": [
+            "Run a finger along one of the onion's lines from top to bottom.",
+            "Find the two O's and the two N's in ONION.",
+            "Talk about which meals at home have onion in them."
+          ]
+        }
       },
       "de": {
         "pdf": "/printables/flipandlearn_vegetables_03_zwiebel_onion.pdf",
@@ -715,8 +931,16 @@
           "Onion"
         ],
         "slug": "zwiebel-ausmalbild",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Zu sehen ist eine runde Zwiebel mit kurzem Stiel und feinen Linien, die von oben zur Wurzel laufen, zweimal nebeneinander. Darunter stehen ZWIEBEL und ONION. ONION hat zwei O und zwei N, in der Mitte steht ein I.",
+          "tracingTips": "Das W ist ein einziger Zug: hinunter, hinauf, hinunter und wieder hinauf, ohne abzusetzen. Auch das Z entsteht in einem Zug: oben quer, Schräge, unten quer. In ZWIEBEL hat das B drei Züge und das E vier, das L ist ein Strich nach unten und nach rechts. ONION kommt mit drei Formen aus: O in einem Zug, N in drei Zügen und I in einem.",
+          "activityIdeas": [
+            "Eine Linie auf der Zwiebel mit dem Finger von oben nach unten nachfahren.",
+            "In ONION die beiden O und die beiden N finden.",
+            "Überlegen, in welchen Gerichten bei Ihnen zu Hause Zwiebeln stecken."
+          ]
+        }
       },
       "ro": {
         "pdf": "/printables/ro-de/flipandlearn_legume_03_ceapa_zwiebel.pdf",
@@ -737,8 +961,16 @@
           "Onion"
         ],
         "slug": "cebolla-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "El dibujo es una cebolla redonda, con un rabito corto arriba y líneas finas de arriba abajo. Aparece dos veces. Debajo están CEBOLLA en español y ONION en inglés. CEBOLLA tiene una doble L, y ONION tiene dos O y dos N.",
+          "tracingTips": "La L es un solo trazo: baja y luego va a la derecha. En CEBOLLA hay dos L seguidas. La B tiene tres trazos: el palo, la curva de arriba y la curva de abajo. En ONION, la O es un solo trazo, la N tiene tres y la I uno.",
+          "activityIdeas": [
+            "Sigue con el dedo una línea de la cebolla, de arriba abajo.",
+            "Busca la doble L en CEBOLLA.",
+            "Habla de qué comidas de casa llevan cebolla."
+          ]
+        }
       }
     }
   },
@@ -755,8 +987,16 @@
           "Mais"
         ],
         "slug": "corn-coloring-page",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "A corn cob covered in small round kernels, with husk leaves spreading out behind it, appears twice. The kernels make a pattern of many small shapes to fill in. Under the pictures are MAIS in German and CORN in English, both four letters long. They share no letters at all, so each word brings its own shapes.",
+          "tracingTips": "M has three strokes: the left side down, then a V from the top left down to the middle and up to the top right, then the right side down. N also has three strokes. S and C are single curves that start at the numbered dot on the upper right. R has three strokes, and its leg comes last.",
+          "activityIdeas": [
+            "Color a few kernels at a time in yellow, then count how many are done.",
+            "Say MAIS and CORN and clap once for each letter.",
+            "Look for corn on a food packet at home."
+          ]
+        }
       },
       "de": {
         "pdf": "/printables/flipandlearn_vegetables_04_mais_corn.pdf",
@@ -766,8 +1006,16 @@
           "Corn"
         ],
         "slug": "mais-ausmalbild",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Ein Maiskolben voller kleiner runder Körner, mit Hüllblättern dahinter, ist zweimal abgebildet. Die Körner ergeben viele kleine Flächen zum Ausmalen. Darunter stehen MAIS und CORN, beide mit vier Buchstaben. Gemeinsame Buchstaben haben sie keine, jedes Wort bringt also eigene Formen mit.",
+          "tracingTips": "Das M hat drei Züge: links hinunter, dann ein V von links oben zur Mitte und hinauf nach rechts oben, zuletzt rechts hinunter. Das N hat ebenfalls drei Züge. S und C sind jeweils ein Bogen, der am Punkt oben rechts beginnt. Beim R kommt das Bein als dritter Zug.",
+          "activityIdeas": [
+            "Immer ein paar Körner gelb ausmalen und dann zählen, wie viele es schon sind.",
+            "MAIS und CORN sprechen und für jeden Buchstaben einmal klatschen.",
+            "Auf einer Verpackung zu Hause nach Mais suchen."
+          ]
+        }
       },
       "ro": {
         "pdf": "/printables/ro-de/flipandlearn_legume_04_porumb_mais.pdf",
@@ -788,8 +1036,16 @@
           "Corn"
         ],
         "slug": "maiz-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Una mazorca de maíz llena de granos redondos, con dos hojas, aparece dos veces. Los granos son muchas formas pequeñas para colorear. Debajo están MAÍZ en español y CORN en inglés. Las dos palabras tienen cuatro letras y no tienen ninguna letra en común.",
+          "tracingTips": "MAÍZ lleva tilde sobre la I. En la ficha, la I es el trazo 1 y la tilde es el trazo 2, de arriba hacia abajo. La M tiene tres trazos y la Z uno solo. En CORN, la C y la O se hacen sin levantar el lápiz, la R tiene tres trazos y la N también.",
+          "activityIdeas": [
+            "Colorea unos pocos granos cada vez y cuenta cuántos llevas.",
+            "Busca maíz en algún envase de la cocina.",
+            "Di MAÍZ y CORN y da una palmada por cada letra."
+          ]
+        }
       }
     }
   },
@@ -806,8 +1062,16 @@
           "Erbse"
         ],
         "slug": "pea-coloring-page",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Each picture shows an open pea pod with three round peas inside and a curly stem at one end. The two pictures match. The tracing words are ERBSE in German and PEA in English. PEA is one of the shortest words in the set, with just three letters, and ERBSE has five.",
+          "tracingTips": "PEA makes a gentle start: P has two strokes, E four and A three. ERBSE has E at the start and at the end, with R, B and S in between. R and B both start with the stem and both have three strokes. S is one curve from the dot at the top right.",
+          "activityIdeas": [
+            "Count the peas in one pod, then in both pods together.",
+            "Color each pea in a slightly different green.",
+            "Count every E in ERBSE and PEA."
+          ]
+        }
       },
       "de": {
         "pdf": "/printables/flipandlearn_vegetables_05_erbse_pea.pdf",
@@ -817,8 +1081,16 @@
           "Pea"
         ],
         "slug": "erbse-ausmalbild",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Jedes Bild zeigt eine offene Erbsenschote mit drei runden Erbsen und einem geringelten Stiel. Die beiden Bilder sind gleich. Darunter stehen ERBSE und PEA. PEA gehört mit drei Buchstaben zu den kürzesten Wörtern der ganzen Reihe, ERBSE hat fünf.",
+          "tracingTips": "PEA eignet sich gut für einen ersten Versuch: P mit zwei Zügen, E mit vier, A mit drei. ERBSE beginnt und endet mit E. Dazwischen stehen R und B, die beide mit dem senkrechten Strich beginnen und je drei Züge haben, und das S als ein einziger Bogen vom Punkt oben rechts.",
+          "activityIdeas": [
+            "Die Erbsen in einer Schote zählen und dann in beiden zusammen.",
+            "Jede Erbse in einem etwas anderen Grün ausmalen.",
+            "Alle E in ERBSE und PEA zählen."
+          ]
+        }
       },
       "ro": {
         "pdf": "/printables/ro-de/flipandlearn_legume_05_mazare_erbse.pdf",
@@ -839,8 +1111,16 @@
           "Pea"
         ],
         "slug": "guisante-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Cada dibujo muestra una vaina abierta con tres guisantes redondos y un rabito rizado. Los dos dibujos son iguales. Debajo están GUISANTE en español y PEA en inglés. GUISANTE tiene ocho letras y PEA solo tres, pero las dos palabras tienen la A y la E.",
+          "tracingTips": "PEA es una palabra corta para empezar: la P tiene dos trazos, la E cuatro y la A tres. GUISANTE es más larga. La G, la U, la I y la S son de un solo trazo cada una. Después vienen la A con tres trazos, la N con tres, la T, que empieza por el palo vertical, y la E con cuatro.",
+          "activityIdeas": [
+            "Cuenta los guisantes de una vaina y luego los de las dos.",
+            "Colorea cada guisante con un verde un poco distinto.",
+            "Cuenta las letras de GUISANTE y de PEA."
+          ]
+        }
       }
     }
   },
@@ -857,8 +1137,16 @@
           "Sonne"
         ],
         "slug": "sun-coloring-page",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "A round sun with pointed rays all around it appears twice, joined by an equals sign. The large circle in the middle leaves space for bright yellow or orange. Below are SONNE in German and SUN in English. Both words start with S and contain N, and the German word has a double N.",
+          "tracingTips": "SUN has three letters and three different shapes. S is a single curve from the dot on the upper right. U is one stroke: down, around the bottom and up the other side. N has three strokes, so the pencil lifts twice. SONNE adds O, which goes around once from the top, and E with four strokes.",
+          "activityIdeas": [
+            "Count the rays of one sun together.",
+            "Color the rays in two colors, taking turns.",
+            "Talk about what the weather is like today."
+          ]
+        }
       },
       "de": {
         "pdf": "/printables/flipandlearn_nature_01_sonne_sun.pdf",
@@ -868,8 +1156,16 @@
           "Sun"
         ],
         "slug": "sonne-ausmalbild",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Eine runde Sonne mit spitzen Strahlen ringsum ist zweimal abgebildet, verbunden durch ein Gleichheitszeichen. Der große Kreis in der Mitte bietet viel Platz für Gelb oder Orange. Darunter stehen SONNE und SUN. Beide beginnen mit S und enthalten N, im deutschen Wort sogar doppelt.",
+          "tracingTips": "SUN besteht aus drei Buchstaben mit drei verschiedenen Formen. Das S ist ein einziger Bogen vom Punkt oben rechts. Das U ist ein Zug: hinunter, unten herum, wieder hinauf. Das N hat drei Züge, der Stift wird also zweimal abgesetzt. In SONNE kommen noch das O, in einem Zug von oben herum, und das E mit vier Zügen dazu.",
+          "activityIdeas": [
+            "Die Strahlen einer Sonne gemeinsam zählen.",
+            "Die Strahlen abwechselnd in zwei Farben ausmalen.",
+            "Darüber sprechen, wie das Wetter heute ist."
+          ]
+        }
       },
       "ro": {
         "pdf": "/printables/ro-de/flipandlearn_natura_01_soare_sonne.pdf",
@@ -890,8 +1186,16 @@
           "Sun"
         ],
         "slug": "sol-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Un sol redondo con rayos en punta alrededor aparece dos veces, con un signo igual en medio. El círculo grande del centro deja mucho espacio para el amarillo o el naranja. Debajo están SOL en español y SUN en inglés. Las dos palabras tienen tres letras y empiezan por S.",
+          "tracingTips": "SOL tiene tres letras y cada una se hace en un solo trazo: la S empieza en el punto de arriba a la derecha, la O empieza arriba y da la vuelta, y la L baja y va a la derecha. En SUN, la U también es un solo trazo, pero la N tiene tres, así que el lápiz se levanta dos veces.",
+          "activityIdeas": [
+            "Cuenta los rayos de un sol.",
+            "Colorea los rayos con dos colores, uno sí y otro no.",
+            "Habla del tiempo que hace hoy."
+          ]
+        }
       }
     }
   },
@@ -908,8 +1212,16 @@
           "Baum"
         ],
         "slug": "tree-coloring-page",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "This sheet shows a tree with a round, cloud-like crown and a straight trunk, drawn twice. The crown is one big shape, which makes it a calm picture to color. Under the pictures are BAUM in German and TREE in English, both four letters long and with no letter in common.",
+          "tracingTips": "TREE ends with two E's, each made of four strokes: the stem, then the top, middle and bottom bars. T starts with its stem, which is stroke 1, and the bar across the top comes second. In BAUM, U is one stroke and M has three, with a V in the middle that goes down and back up. A has three strokes, with the crossbar last.",
+          "activityIdeas": [
+            "Color the trunk brown and the crown in the colors of the season.",
+            "Find a tree outside and point to its trunk and its crown.",
+            "Count the letters in BAUM and TREE and check that both have four."
+          ]
+        }
       },
       "de": {
         "pdf": "/printables/flipandlearn_nature_02_baum_tree.pdf",
@@ -919,8 +1231,16 @@
           "Tree"
         ],
         "slug": "baum-ausmalbild",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Ein Baum mit runder, wolkiger Krone und geradem Stamm ist zweimal zu sehen. Die Krone ist eine einzige große Fläche und lässt sich in Ruhe ausmalen. Darunter stehen BAUM und TREE, beide mit vier Buchstaben und ohne gemeinsamen Buchstaben.",
+          "tracingTips": "TREE endet mit zwei E, jedes mit vier Zügen: Strich, oben, Mitte, unten. Beim T ist Zug 1 der senkrechte Strich, der Balken oben kommt als Zug 2. In BAUM hat das U einen Zug und das M drei, mit einem V in der Mitte, das hinunter und wieder hinauf führt. Das A hat drei Züge, mit dem Querstrich zuletzt.",
+          "activityIdeas": [
+            "Den Stamm braun und die Krone in den Farben der Jahreszeit ausmalen.",
+            "Draußen einen Baum suchen und auf Stamm und Krone zeigen.",
+            "Die Buchstaben in BAUM und TREE zählen."
+          ]
+        }
       },
       "ro": {
         "pdf": "/printables/ro-de/flipandlearn_natura_02_copac_baum.pdf",
@@ -941,8 +1261,16 @@
           "Tree"
         ],
         "slug": "arbol-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Un árbol con una copa redonda, como una nube, y un tronco recto aparece dos veces. La copa es una sola forma grande para colorear. Debajo están ÁRBOL en español y TREE en inglés. Las dos palabras tienen la letra R.",
+          "tracingTips": "ÁRBOL empieza con una A con tilde. En la ficha, la A tiene tres trazos y la tilde es el trazo 4, que se hace al final, de arriba hacia abajo. Después vienen la R con tres trazos, la B con tres, la O con uno y la L con uno. TREE termina con dos E, cada una con cuatro trazos.",
+          "activityIdeas": [
+            "Colorea el tronco de marrón y la copa con los colores de la estación del año.",
+            "Busca un árbol en la calle y señala el tronco y la copa.",
+            "Cuenta las letras de ÁRBOL y de TREE."
+          ]
+        }
       }
     }
   },
@@ -959,8 +1287,16 @@
           "Blume"
         ],
         "slug": "flower-coloring-page",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "A flower with six petals around a round center, a long stem and two leaves appears twice, side by side. Each petal is a separate shape, so the flower can have one color or six. Below are BLUME in German and FLOWER in English. Both words contain L and E, and FLOWER has six letters to the five of BLUME.",
+          "tracingTips": "W in FLOWER is one continuous stroke that goes down, up, down and up again. F has three strokes: the stem, the top bar and the shorter middle bar. In BLUME, B has three strokes, L one, U one, M three and E four, which makes twelve in total.",
+          "activityIdeas": [
+            "Color each of the six petals in a different color.",
+            "Count the leaves on the stem, then the petals.",
+            "On your next walk, look for flowers and name their colors."
+          ]
+        }
       },
       "de": {
         "pdf": "/printables/flipandlearn_nature_03_blume_flower.pdf",
@@ -970,8 +1306,16 @@
           "Flower"
         ],
         "slug": "blume-ausmalbild",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Eine Blume mit sechs Blütenblättern um eine runde Mitte, einem langen Stiel und zwei Blättern ist zweimal abgebildet. Jedes Blütenblatt ist eine eigene Fläche, die Blume kann also eine Farbe bekommen oder sechs. Darunter stehen BLUME und FLOWER. L und E kommen in beiden Wörtern vor.",
+          "tracingTips": "Das W in FLOWER ist ein einziger Zug: hinunter, hinauf, hinunter, hinauf. Das F hat drei Züge, den Strich, den oberen und den kürzeren mittleren Balken. In BLUME hat das B drei Züge, L einen, U einen, M drei und E vier, zusammen also zwölf.",
+          "activityIdeas": [
+            "Jedes der sechs Blütenblätter in einer anderen Farbe ausmalen.",
+            "Erst die Blätter am Stiel zählen, dann die Blütenblätter.",
+            "Beim nächsten Spaziergang nach Blumen suchen und ihre Farben benennen."
+          ]
+        }
       },
       "ro": {
         "pdf": "/printables/ro-de/flipandlearn_natura_03_floare_blume.pdf",
@@ -992,8 +1336,16 @@
           "Flower"
         ],
         "slug": "flor-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Una flor con seis pétalos alrededor de un centro redondo, un tallo largo y dos hojas aparece dos veces. Cada pétalo es una forma separada. Debajo están FLOR en español y FLOWER en inglés. Las dos palabras empiezan con las mismas tres letras, F, L y O, y terminan con R.",
+          "tracingTips": "La F tiene tres trazos: el palo, la línea de arriba y la línea del medio. La L y la O se hacen sin levantar el lápiz. En FLOWER, la W también es un solo trazo: baja, sube, baja y vuelve a subir. La R tiene tres trazos en las dos palabras, y la E de FLOWER tiene cuatro.",
+          "activityIdeas": [
+            "Colorea cada uno de los seis pétalos de un color.",
+            "Cuenta las hojas del tallo y luego los pétalos.",
+            "En un paseo, busca flores y di de qué color son."
+          ]
+        }
       }
     }
   },
@@ -1010,8 +1362,21 @@
           "Wolke"
         ],
         "slug": "cloud-coloring-page",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "This sheet is a little different from the others: the two pictures are not exactly the same. On the left is a plain cloud, and on the right the same cloud has four raindrops falling from it, with an equals sign between them. Below are WOLKE in German and CLOUD in English. Both words have five letters and share L and O.",
+          "tracingTips": "W is one stroke: down, up, down and up, without stopping. K has two strokes, the stem and then a line that goes in to the stem and out again. CLOUD has four single-stroke letters in a row: C, L, O and U. Only the D at the end needs two strokes, the stem and then the curve.",
+          "activityIdeas": [
+            "Color the raindrops blue and the clouds gray or white.",
+            "Talk about how the two clouds differ: which one brings rain?",
+            "Look out of the window and describe the clouds you see."
+          ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "From a picture on paper to the app",
+          "text": "The two clouds on this sheet are not the same: one is a plain cloud, the other has four raindrops, so there is a difference to talk about. In {app}, your child turns over cards to find pairs, and the app adds spoken pronunciation, 21 themed categories and 9 languages."
+        }
       },
       "de": {
         "pdf": "/printables/flipandlearn_nature_04_wolke_cloud.pdf",
@@ -1021,8 +1386,21 @@
           "Cloud"
         ],
         "slug": "wolke-ausmalbild",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Dieses Blatt ist etwas anders als die übrigen: Die beiden Bilder sind nicht ganz gleich. Links ist eine einfache Wolke, rechts dieselbe Wolke mit vier Regentropfen, dazwischen steht ein Gleichheitszeichen. Darunter folgen WOLKE und CLOUD. Beide Wörter haben fünf Buchstaben, gemeinsam sind ihnen L und O.",
+          "tracingTips": "Das W ist ein Zug: hinunter, hinauf, hinunter, hinauf. Das K hat zwei Züge, den Strich und eine Linie, die zum Strich hin und wieder hinaus führt. In CLOUD stehen vier Buchstaben mit je einem Zug hintereinander: C, L, O und U. Nur das D am Ende braucht zwei, erst den Strich, dann den Bogen.",
+          "activityIdeas": [
+            "Die Regentropfen blau und die Wolken grau oder weiß ausmalen.",
+            "Über den Unterschied der beiden Wolken sprechen: Welche bringt Regen?",
+            "Aus dem Fenster schauen und die Wolken am Himmel beschreiben."
+          ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "Vom Bild auf dem Blatt zur App",
+          "text": "Die beiden Wolken auf diesem Blatt sind nicht gleich: Eine ist eine einfache Wolke, die andere hat vier Regentropfen. Über diesen Unterschied lässt sich gut sprechen. In {app} deckt Ihr Kind Karten auf und sucht Paare. Dazu kommen gesprochene Aussprache, 21 Kategorien und 9 Sprachen."
+        }
       },
       "ro": {
         "pdf": "/printables/ro-de/flipandlearn_natura_04_nor_wolke.pdf",
@@ -1043,8 +1421,21 @@
           "Cloud"
         ],
         "slug": "nube-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "En esta ficha los dos dibujos no son del todo iguales. A la izquierda hay una nube sola, y a la derecha está la misma nube con cuatro gotas de lluvia. Entre las dos hay un signo igual. Debajo están NUBE en español y CLOUD en inglés. Las dos palabras tienen la letra U.",
+          "tracingTips": "En NUBE, la N tiene tres trazos, la U uno, la B tres y la E cuatro. En CLOUD hay cuatro letras seguidas de un solo trazo: C, L, O y U. La D del final tiene dos trazos: el palo y la curva.",
+          "activityIdeas": [
+            "Colorea las gotas de azul y las nubes de gris o de blanco.",
+            "Habla de la diferencia entre las dos nubes: ¿cuál trae lluvia?",
+            "Mira por la ventana y describe las nubes que ves."
+          ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "Del dibujo en papel a la app",
+          "text": "Las dos nubes de esta ficha no son iguales: una es una nube sola y la otra tiene cuatro gotas de lluvia. Puedes hablar con tu hijo de esa diferencia. En {app}, tu hijo da la vuelta a las cartas y busca parejas, y la app además tiene pronunciación, 21+ categorías y 9 idiomas."
+        }
       }
     }
   },
@@ -1061,8 +1452,16 @@
           "Stern"
         ],
         "slug": "star-coloring-page",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Two identical five-pointed stars fill the top of this sheet. With straight sides and sharp points, they are a clear, simple shape to color. Below are STERN in German and STAR in English. The words start with the same two letters, S and T, and both contain R.",
+          "tracingTips": "Both words begin with S, a single curve from the dot on the upper right, and T, where the stem is stroke 1 and the bar is stroke 2. STAR then has A in three strokes and R in three. STERN goes on with E in four strokes, R in three and N in three.",
+          "activityIdeas": [
+            "Count the points of one star.",
+            "Draw small stars around the two big ones.",
+            "Look for stars in the sky together one evening."
+          ]
+        }
       },
       "de": {
         "pdf": "/printables/flipandlearn_nature_05_stern_star.pdf",
@@ -1072,8 +1471,16 @@
           "Star"
         ],
         "slug": "stern-ausmalbild",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Zwei gleiche Sterne mit fünf Zacken füllen den oberen Teil des Blatts. Gerade Kanten und spitze Zacken machen sie zu einer klaren Form zum Ausmalen. Darunter stehen STERN und STAR. Die Wörter beginnen mit denselben zwei Buchstaben, S und T, und beide enthalten ein R.",
+          "tracingTips": "Beide Wörter beginnen mit dem S, einem einzigen Bogen vom Punkt oben rechts, und dem T, bei dem der senkrechte Strich Zug 1 und der Balken Zug 2 ist. STAR geht mit dem A in drei Zügen und dem R in drei Zügen weiter. STERN hat danach das E mit vier, das R mit drei und das N mit drei Zügen.",
+          "activityIdeas": [
+            "Die Zacken eines Sterns zählen.",
+            "Kleine Sterne rund um die beiden großen malen.",
+            "An einem klaren Abend gemeinsam nach Sternen am Himmel schauen."
+          ]
+        }
       },
       "ro": {
         "pdf": "/printables/ro-de/flipandlearn_natura_05_stea_stern.pdf",
@@ -1094,8 +1501,16 @@
           "Star"
         ],
         "slug": "estrella-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Dos estrellas iguales de cinco puntas ocupan la parte de arriba de la ficha. Tienen lados rectos y puntas marcadas. Debajo están ESTRELLA en español y STAR en inglés. Dentro de ESTRELLA están todas las letras de STAR: S, T, A y R.",
+          "tracingTips": "ESTRELLA tiene ocho letras, con dos E y dos L. La E tiene cuatro trazos y la L uno. La T empieza por el palo vertical, que es el trazo 1, y sigue con la línea de arriba. En STAR, la S es un solo trazo, la A tiene tres y la R tres.",
+          "activityIdeas": [
+            "Cuenta las puntas de una estrella.",
+            "Dibuja estrellas pequeñas alrededor de las grandes.",
+            "Por la noche, mira el cielo y busca estrellas."
+          ]
+        }
       }
     }
   },
@@ -1121,6 +1536,11 @@
             "Hold up one finger, then ask your child to find just one spoon, one sock, one book.",
             "Color the apple in a real apple color, such as red, green or yellow."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "From counting on paper to the app",
+          "text": "On this sheet the big number and the apples next to it go together: the number says how many apples there are. In {app}, your child turns over cards to find pairs, and the app adds spoken pronunciation, 21 themed categories and 9 languages."
         }
       },
       "de": {
@@ -1140,6 +1560,11 @@
             "Durch die Wohnung gehen und Dinge suchen, die es nur einmal gibt, etwa die Haustür.",
             "Einen Finger hochhalten und das Wort dazu sagen, zuerst auf Deutsch, danach auf Englisch."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "Vom Zählen auf dem Blatt zur App",
+          "text": "Auf diesem Blatt gehören die große Zahl und die Äpfel daneben zusammen: Die Zahl sagt, wie viele Äpfel es sind. In {app} deckt Ihr Kind Karten auf und sucht Paare. Dazu kommen gesprochene Aussprache, 21 Kategorien und 9 Sprachen."
         }
       },
       "ro": {
@@ -1161,8 +1586,21 @@
           "One"
         ],
         "slug": "uno-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Un 1 grande para colorear está al lado de una sola manzana, con un signo igual en medio. Debajo están UNO en español y ONE en inglés. Las dos palabras tienen tres letras, y las dos tienen la O y la N.",
+          "tracingTips": "UNO tiene dos letras de un solo trazo: la U, que baja, da la vuelta y sube, y la O, que empieza arriba. La N tiene tres trazos. En ONE, la E tiene cuatro trazos: el palo y tres líneas. El 1 grande es solo para colorear y no tiene flechas.",
+          "activityIdeas": [
+            "Busca en casa una cosa de la que solo hay una.",
+            "Colorea el 1 y la manzana del mismo color.",
+            "Levanta un dedo y di uno y one."
+          ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "De contar en papel a la app",
+          "text": "En esta ficha, el número grande y las manzanas de al lado van juntos: el número dice cuántas manzanas hay. En {app}, tu hijo da la vuelta a las cartas y busca parejas, y la app además tiene pronunciación, 21+ categorías y 9 idiomas."
+        }
       }
     }
   },
@@ -1188,6 +1626,11 @@
             "Clap twice, then say \"two\" and \"zwei\".",
             "Point to your own eyes, ears and hands and count each pair together."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "From counting on paper to the app",
+          "text": "On this sheet the big number and the apples next to it go together: the number says how many apples there are. In {app}, your child turns over cards to find pairs, and the app adds spoken pronunciation, 21 themed categories and 9 languages."
         }
       },
       "de": {
@@ -1207,6 +1650,11 @@
             "Zweimal in die Hände klatschen und anschließend „zwei“ und „two“ rufen.",
             "Zwei Löffel auf den Tisch legen und fragen, was passiert, wenn einer fehlt."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "Vom Zählen auf dem Blatt zur App",
+          "text": "Auf diesem Blatt gehören die große Zahl und die Äpfel daneben zusammen: Die Zahl sagt, wie viele Äpfel es sind. In {app} deckt Ihr Kind Karten auf und sucht Paare. Dazu kommen gesprochene Aussprache, 21 Kategorien und 9 Sprachen."
         }
       },
       "ro": {
@@ -1228,8 +1676,21 @@
           "Two"
         ],
         "slug": "dos-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Un 2 grande está al lado de dos manzanas, una encima de la otra. Entre el número y las manzanas hay un signo igual. Debajo están DOS en español y TWO en inglés. Las dos palabras tienen tres letras y la O.",
+          "tracingTips": "La D tiene dos trazos: el palo y la curva. La O y la S son de un solo trazo. En TWO, la T empieza por el palo vertical, y la W es un solo trazo que baja, sube, baja y sube. El 2 grande es para colorear y no tiene flechas.",
+          "activityIdeas": [
+            "Busca cosas que van de dos en dos, como los zapatos.",
+            "Colorea cada manzana de un color.",
+            "Da dos palmadas y di dos y two."
+          ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "De contar en papel a la app",
+          "text": "En esta ficha, el número grande y las manzanas de al lado van juntos: el número dice cuántas manzanas hay. En {app}, tu hijo da la vuelta a las cartas y busca parejas, y la app además tiene pronunciación, 21+ categorías y 9 idiomas."
+        }
       }
     }
   },
@@ -1255,6 +1716,11 @@
             "Set three pieces of fruit in a triangle like the apples on the page.",
             "Jump three times, saying \"drei\" on the last jump and \"three\" on the next round."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "From counting on paper to the app",
+          "text": "On this sheet the big number and the apples next to it go together: the number says how many apples there are. In {app}, your child turns over cards to find pairs, and the app adds spoken pronunciation, 21 themed categories and 9 languages."
         }
       },
       "de": {
@@ -1274,6 +1740,11 @@
             "Drei Äpfel oder Bauklötze so legen wie auf dem Blatt.",
             "Gemeinsam vor dem Spiegel „three“ sagen und die Zungenspitze suchen."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "Vom Zählen auf dem Blatt zur App",
+          "text": "Auf diesem Blatt gehören die große Zahl und die Äpfel daneben zusammen: Die Zahl sagt, wie viele Äpfel es sind. In {app} deckt Ihr Kind Karten auf und sucht Paare. Dazu kommen gesprochene Aussprache, 21 Kategorien und 9 Sprachen."
         }
       },
       "ro": {
@@ -1295,8 +1766,21 @@
           "Three"
         ],
         "slug": "tres-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Un 3 grande está al lado de tres manzanas: dos arriba y una abajo. Debajo están TRES en español y THREE en inglés. Las dos palabras empiezan por T y tienen la R y la E.",
+          "tracingTips": "Las dos palabras empiezan por T: el trazo 1 es el palo vertical y el trazo 2 es la línea de arriba. En THREE hay dos E seguidas, cada una con cuatro trazos, y la H tiene tres. En TRES, la S es un solo trazo. El 3 grande no tiene flechas, es para colorear.",
+          "activityIdeas": [
+            "Cuenta tres cosas en la habitación.",
+            "Pon tres piezas de fruta como las manzanas de la ficha.",
+            "Salta tres veces y cuenta en voz alta."
+          ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "De contar en papel a la app",
+          "text": "En esta ficha, el número grande y las manzanas de al lado van juntos: el número dice cuántas manzanas hay. En {app}, tu hijo da la vuelta a las cartas y busca parejas, y la app además tiene pronunciación, 21+ categorías y 9 idiomas."
+        }
       }
     }
   },
@@ -1322,6 +1806,11 @@
             "Line up four crayons, then use those four colors for the four apples.",
             "Tap four corners of the sheet, saying \"vier\" or \"four\" at the end."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "From counting on paper to the app",
+          "text": "On this sheet the big number and the apples next to it go together: the number says how many apples there are. In {app}, your child turns over cards to find pairs, and the app adds spoken pronunciation, 21 themed categories and 9 languages."
         }
       },
       "de": {
@@ -1341,6 +1830,11 @@
             "Vier Stifte aussuchen und jedem Apfel eine eigene Farbe geben.",
             "Auf allen vieren durchs Zimmer krabbeln und dabei „vier, four“ sagen."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "Vom Zählen auf dem Blatt zur App",
+          "text": "Auf diesem Blatt gehören die große Zahl und die Äpfel daneben zusammen: Die Zahl sagt, wie viele Äpfel es sind. In {app} deckt Ihr Kind Karten auf und sucht Paare. Dazu kommen gesprochene Aussprache, 21 Kategorien und 9 Sprachen."
         }
       },
       "ro": {
@@ -1362,8 +1856,21 @@
           "Four"
         ],
         "slug": "cuatro-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Un 4 grande está al lado de cuatro manzanas en dos filas de dos. Debajo están CUATRO en español y FOUR en inglés. Las dos palabras tienen la U, la R y la O.",
+          "tracingTips": "CUATRO tiene seis letras. La C, la U y la O son de un solo trazo, la A y la R tienen tres trazos cada una, y la T dos. En FOUR, la F tiene tres trazos: el palo, la línea de arriba y la del medio. El 4 grande es solo para colorear.",
+          "activityIdeas": [
+            "Cuenta las patas de una silla o de una mesa.",
+            "Colorea dos manzanas de un color y dos de otro.",
+            "Busca la U, la R y la O en las dos palabras."
+          ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "De contar en papel a la app",
+          "text": "En esta ficha, el número grande y las manzanas de al lado van juntos: el número dice cuántas manzanas hay. En {app}, tu hijo da la vuelta a las cartas y busca parejas, y la app además tiene pronunciación, 21+ categorías y 9 idiomas."
+        }
       }
     }
   },
@@ -1382,13 +1889,18 @@
         "slug": "five-coloring-page",
         "published": true,
         "copy": {
-          "intro": "Five apples, in two pairs with one more underneath, sit next to a tall outlined 5. This is the only numbers sheet with an umlaut: FÜNF has two dots above the U, each with its own number. Under it comes FIVE. The Ü has no direct English match, so an easy approach is to say \"ee\" with rounded lips.",
+          "intro": "Five apples, in two pairs with one more underneath, sit next to a tall outlined 5. This is the only numbers sheet with an umlaut: FÜNF has two dots above the U, each with its own number. Under it comes FIVE. English has no Ü, and in the app the word FÜNF is spoken aloud.",
           "tracingTips": "FÜNF has two F letters with three strokes each. The U is drawn first as one curve, and the dots follow as strokes 2 and 3, so they are the last part of that letter. In FIVE, the V is a single down-and-up, and the E finishes with four strokes. The digit is an outline only, with no arrows.",
           "activityIdeas": [
             "Spread out one hand and count the fingers in both languages.",
             "Press a fingertip in paint or ink to make the two dots above the U.",
             "High-five once, then say \"five\" and \"fünf\"."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "From counting on paper to the app",
+          "text": "On this sheet the big number and the apples next to it go together: the number says how many apples there are. In {app}, your child turns over cards to find pairs, and the app adds spoken pronunciation, 21 themed categories and 9 languages."
         }
       },
       "de": {
@@ -1408,6 +1920,11 @@
             "Mit fünf Fingern abklatschen und dabei „five“ rufen.",
             "Die Hand auf ein leeres Blatt legen, umfahren und jeden Finger nummerieren."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "Vom Zählen auf dem Blatt zur App",
+          "text": "Auf diesem Blatt gehören die große Zahl und die Äpfel daneben zusammen: Die Zahl sagt, wie viele Äpfel es sind. In {app} deckt Ihr Kind Karten auf und sucht Paare. Dazu kommen gesprochene Aussprache, 21 Kategorien und 9 Sprachen."
         }
       },
       "ro": {
@@ -1429,8 +1946,21 @@
           "Five"
         ],
         "slug": "cinco-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Un 5 grande está al lado de cinco manzanas: dos filas de dos y una más abajo. Debajo están CINCO en español y FIVE en inglés. Las dos palabras tienen la letra I.",
+          "tracingTips": "CINCO tiene dos C, y cada C es un solo trazo que empieza en el punto de arriba a la derecha. La N tiene tres trazos. En FIVE, la V es un solo trazo: baja hasta la punta y vuelve a subir. La F tiene tres trazos y la E cuatro.",
+          "activityIdeas": [
+            "Cuenta los dedos de una mano.",
+            "Colorea las cinco manzanas y cuéntalas en voz alta.",
+            "Busca la I en CINCO y en FIVE."
+          ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "De contar en papel a la app",
+          "text": "En esta ficha, el número grande y las manzanas de al lado van juntos: el número dice cuántas manzanas hay. En {app}, tu hijo da la vuelta a las cartas y busca parejas, y la app además tiene pronunciación, 21+ categorías y 9 idiomas."
+        }
       }
     }
   },
@@ -1456,6 +1986,11 @@
             "Roll a die until a six appears, then say both words.",
             "Color each row of apples differently so the two-two-two pattern stands out."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "From counting on paper to the app",
+          "text": "On this sheet the big number and the apples next to it go together: the number says how many apples there are. In {app}, your child turns over cards to find pairs, and the app adds spoken pronunciation, 21 themed categories and 9 languages."
         }
       },
       "de": {
@@ -1475,6 +2010,11 @@
             "Im Eierkarton sechs Mulden abzählen oder sechs Bauklötze in Zweierreihen legen.",
             "Die Apfelreihen unterschiedlich ausmalen und nachzählen: zwei, vier, sechs."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "Vom Zählen auf dem Blatt zur App",
+          "text": "Auf diesem Blatt gehören die große Zahl und die Äpfel daneben zusammen: Die Zahl sagt, wie viele Äpfel es sind. In {app} deckt Ihr Kind Karten auf und sucht Paare. Dazu kommen gesprochene Aussprache, 21 Kategorien und 9 Sprachen."
         }
       },
       "ro": {
@@ -1496,8 +2036,21 @@
           "Six"
         ],
         "slug": "seis-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Un 6 grande está al lado de seis manzanas en tres filas de dos. Debajo están SEIS en español y SIX en inglés. Las dos palabras empiezan por S y tienen la I.",
+          "tracingTips": "SEIS tiene dos S, una al principio y otra al final. Cada S es un solo trazo. La E tiene cuatro trazos y la I uno. En SIX, la X tiene dos trazos: primero la línea que baja de izquierda a derecha y luego la que baja de derecha a izquierda.",
+          "activityIdeas": [
+            "Cuenta seis cosas iguales, como seis cucharas.",
+            "Colorea las manzanas fila por fila.",
+            "Busca la S y la I en las dos palabras."
+          ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "De contar en papel a la app",
+          "text": "En esta ficha, el número grande y las manzanas de al lado van juntos: el número dice cuántas manzanas hay. En {app}, tu hijo da la vuelta a las cartas y busca parejas, y la app además tiene pronunciación, 21+ categorías y 9 idiomas."
+        }
       }
     }
   },
@@ -1523,6 +2076,11 @@
             "Trace S, E and N in one color wherever they appear in both words.",
             "Lay out seven buttons or coins in the same three-two-two pattern."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "From counting on paper to the app",
+          "text": "On this sheet the big number and the apples next to it go together: the number says how many apples there are. In {app}, your child turns over cards to find pairs, and the app adds spoken pronunciation, 21 themed categories and 9 languages."
         }
       },
       "de": {
@@ -1542,6 +2100,11 @@
             "Die sieben Zwerge aus dem Märchen aufzählen, so weit es klappt.",
             "Sieben Knöpfe in drei Reihen legen, genau wie die Äpfel."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "Vom Zählen auf dem Blatt zur App",
+          "text": "Auf diesem Blatt gehören die große Zahl und die Äpfel daneben zusammen: Die Zahl sagt, wie viele Äpfel es sind. In {app} deckt Ihr Kind Karten auf und sucht Paare. Dazu kommen gesprochene Aussprache, 21 Kategorien und 9 Sprachen."
         }
       },
       "ro": {
@@ -1563,8 +2126,21 @@
           "Seven"
         ],
         "slug": "siete-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Un 7 grande está al lado de siete manzanas: tres arriba y dos filas de dos. Debajo están SIETE en español y SEVEN en inglés. Las dos palabras empiezan por S y tienen dos E.",
+          "tracingTips": "Las dos palabras tienen dos E, y cada E tiene cuatro trazos: el palo y tres líneas. En SIETE, la T empieza por el palo vertical. En SEVEN, la V es un solo trazo y la N tiene tres. El 7 grande no tiene flechas.",
+          "activityIdeas": [
+            "Di los siete días de la semana y toca una manzana con cada día.",
+            "Colorea las tres manzanas de arriba de un color y las demás de otro.",
+            "Cuenta las E de SIETE y de SEVEN."
+          ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "De contar en papel a la app",
+          "text": "En esta ficha, el número grande y las manzanas de al lado van juntos: el número dice cuántas manzanas hay. En {app}, tu hijo da la vuelta a las cartas y busca parejas, y la app además tiene pronunciación, 21+ categorías y 9 idiomas."
+        }
       }
     }
   },
@@ -1583,13 +2159,18 @@
         "slug": "eight-coloring-page",
         "published": true,
         "copy": {
-          "intro": "A rounded 8 with two holes sits beside eight apples in rows of three, two and three. Below them, ACHT and EIGHT appear as outlines to trace. Acht has the throaty German \"ch\" sound, a bit like clearing your throat softly. Try it aloud together. Both words end with the letters H and T.",
+          "intro": "A rounded 8 with two holes sits beside eight apples in rows of three, two and three. Below them, ACHT and EIGHT appear as outlines to trace. Say both words aloud together and listen for how different they are. Both words end with the letters H and T.",
           "tracingTips": "In EIGHT, the G is the letter to watch. It runs around in one stroke, then H and T follow, each with its numbers. In ACHT, A has two sloping strokes from the top and a crossbar as stroke 3. The big digit has no arrows. On another piece of paper, one way your child can write an 8 is to draw an S and curve back up to the start.",
           "activityIdeas": [
             "Look for eight in real life, such as the legs on a toy spider.",
             "Walk or drive a toy car around a big 8 taped to the floor.",
             "Underline H and T in both words and count how many letters are left."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "From counting on paper to the app",
+          "text": "On this sheet the big number and the apples next to it go together: the number says how many apples there are. In {app}, your child turns over cards to find pairs, and the app adds spoken pronunciation, 21 themed categories and 9 languages."
         }
       },
       "de": {
@@ -1609,6 +2190,11 @@
             "Die Beine einer Spielzeugspinne zählen, falls eine im Kinderzimmer wohnt.",
             "Die Buchstaben H und T in beiden Wörtern einkreisen und vergleichen."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "Vom Zählen auf dem Blatt zur App",
+          "text": "Auf diesem Blatt gehören die große Zahl und die Äpfel daneben zusammen: Die Zahl sagt, wie viele Äpfel es sind. In {app} deckt Ihr Kind Karten auf und sucht Paare. Dazu kommen gesprochene Aussprache, 21 Kategorien und 9 Sprachen."
         }
       },
       "ro": {
@@ -1630,8 +2216,21 @@
           "Eight"
         ],
         "slug": "ocho-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Un 8 grande está al lado de ocho manzanas: tres arriba, dos en el medio y tres abajo. Debajo están OCHO en español y EIGHT en inglés. Las dos palabras tienen la H.",
+          "tracingTips": "OCHO tiene dos O, al principio y al final, y una C. Las tres son de un solo trazo. La H tiene tres trazos: primero los dos palos y después la línea del medio. En EIGHT, la G es un solo trazo y la T empieza por el palo vertical.",
+          "activityIdeas": [
+            "Cuenta ocho pasos por la habitación.",
+            "Colorea las manzanas de arriba, del medio y de abajo con tres colores.",
+            "Busca la H en OCHO y en EIGHT."
+          ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "De contar en papel a la app",
+          "text": "En esta ficha, el número grande y las manzanas de al lado van juntos: el número dice cuántas manzanas hay. En {app}, tu hijo da la vuelta a las cartas y busca parejas, y la app además tiene pronunciación, 21+ categorías y 9 idiomas."
+        }
       }
     }
   },
@@ -1657,6 +2256,11 @@
             "Make a square of nine stickers or blocks on the table.",
             "Find every N in both words and trace it again with a finger."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "From counting on paper to the app",
+          "text": "On this sheet the big number and the apples next to it go together: the number says how many apples there are. In {app}, your child turns over cards to find pairs, and the app adds spoken pronunciation, 21 themed categories and 9 languages."
         }
       },
       "de": {
@@ -1676,6 +2280,11 @@
             "Aus neun Bauklötzen ein Quadrat bauen.",
             "Alle N mit dem Finger nachfahren und dabei laut mitzählen."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "Vom Zählen auf dem Blatt zur App",
+          "text": "Auf diesem Blatt gehören die große Zahl und die Äpfel daneben zusammen: Die Zahl sagt, wie viele Äpfel es sind. In {app} deckt Ihr Kind Karten auf und sucht Paare. Dazu kommen gesprochene Aussprache, 21 Kategorien und 9 Sprachen."
         }
       },
       "ro": {
@@ -1697,8 +2306,21 @@
           "Nine"
         ],
         "slug": "nueve-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Un 9 grande está al lado de nueve manzanas en tres filas de tres. Debajo están NUEVE en español y NINE en inglés. Las dos palabras empiezan por N y terminan con E.",
+          "tracingTips": "La N tiene tres trazos, así que el lápiz se levanta dos veces. En NINE hay dos N. En NUEVE, la U y la V son de un solo trazo: la U baja, da la vuelta y sube, y la V baja hasta la punta y sube. La E tiene cuatro trazos.",
+          "activityIdeas": [
+            "Cuenta las manzanas fila por fila: tres, seis, nueve.",
+            "Colorea cada fila de un color.",
+            "Cuenta las N de NUEVE y de NINE."
+          ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "De contar en papel a la app",
+          "text": "En esta ficha, el número grande y las manzanas de al lado van juntos: el número dice cuántas manzanas hay. En {app}, tu hijo da la vuelta a las cartas y busca parejas, y la app además tiene pronunciación, 21+ categorías y 9 idiomas."
+        }
       }
     }
   },
@@ -1724,6 +2346,11 @@
             "Count ten steps across the room, then back again in German.",
             "Put ten small snacks in rows like the apples and count them as they go."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "From counting on paper to the app",
+          "text": "On this sheet the big number and the apples next to it go together: the number says how many apples there are. In {app}, your child turns over cards to find pairs, and the app adds spoken pronunciation, 21 themed categories and 9 languages."
         }
       },
       "de": {
@@ -1743,6 +2370,11 @@
             "Zehn Schritte durch den Flur gehen und bei jedem Schritt eine Zahl sagen.",
             "Zehn Kekse oder Bauklötze in Reihen legen wie die Äpfel auf dem Blatt."
           ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "Vom Zählen auf dem Blatt zur App",
+          "text": "Auf diesem Blatt gehören die große Zahl und die Äpfel daneben zusammen: Die Zahl sagt, wie viele Äpfel es sind. In {app} deckt Ihr Kind Karten auf und sucht Paare. Dazu kommen gesprochene Aussprache, 21 Kategorien und 9 Sprachen."
         }
       },
       "ro": {
@@ -1764,8 +2396,21 @@
           "Ten"
         ],
         "slug": "diez-ficha-para-colorear",
-        "published": false,
-        "copy": ""
+        "published": true,
+        "copy": {
+          "intro": "Un 10 grande está al lado de diez manzanas en cuatro filas. Es el último número de la serie. Debajo están DIEZ en español y TEN en inglés. Las dos palabras tienen la E.",
+          "tracingTips": "DIEZ termina con una Z, que es un solo trazo: arriba, la diagonal y abajo. La D tiene dos trazos y la E cuatro. En TEN, la T empieza por el palo vertical, la E tiene cuatro trazos y la N tres. El 10 grande no tiene flechas.",
+          "activityIdeas": [
+            "Cuenta los dedos de las dos manos.",
+            "Cuenta las diez manzanas y colorea una cada vez.",
+            "Repasa las fichas de números en orden, del 1 al 10."
+          ]
+        },
+        "picturesIdentical": false,
+        "cta": {
+          "heading": "De contar en papel a la app",
+          "text": "En esta ficha, el número grande y las manzanas de al lado van juntos: el número dice cuántas manzanas hay. En {app}, tu hijo da la vuelta a las cartas y busca parejas, y la app además tiene pronunciación, 21+ categorías y 9 idiomas."
+        }
       }
     }
   },

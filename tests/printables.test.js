@@ -18,9 +18,13 @@ const APP_TITLES = {
   ro: 'Flip & Learn: Vocabular copii',
   es: 'Flip & Learn: Vocabulario',
 };
-const PILOT_CATEGORIES = ['animals', 'numbers'];
-const PILOT_LOCALES = ['en', 'de'];
-const isPilot = (row, locale) => PILOT_CATEGORIES.includes(row.category) && PILOT_LOCALES.includes(locale);
+// What is live: the pilot (animals, numbers in en and de) plus batch 2 (fruits, vegetables,
+// nature in en and de; every category but Halloween in es). Halloween and RO stay unpublished.
+const REGULAR_CATEGORIES = ['animals', 'fruits', 'vegetables', 'nature', 'numbers'];
+const PUBLISHED_CATEGORIES = { en: REGULAR_CATEGORIES, de: REGULAR_CATEGORIES, ro: [], es: REGULAR_CATEGORIES };
+const COPY_LOCALES = ['en', 'de', 'es'];
+const isPublished = (row, locale) => PUBLISHED_CATEGORIES[locale].includes(row.category);
+const publishedLocales = (row) => P.LOCALE_ORDER.filter((l) => isPublished(row, l));
 const SAMPLE_COPY = { intro: 'First paragraph.', tracingTips: 'Second paragraph.', activityIdeas: ['One idea.', 'Another idea.'] };
 const COUNTS = { animals: 5, fruits: 5, vegetables: 5, nature: 5, numbers: 10, halloween: 5 };
 
@@ -127,14 +131,16 @@ test('registry: words match the text each hub shows for that PDF', () => {
   }
 });
 
-test('registry: published set is exactly the 30 pilot pages, and copy exists only for them', () => {
+test('registry: published set is exactly the 90 pages (no Halloween, no RO), and copy exists only for them', () => {
+  let count = 0;
   for (const row of registry()) {
     for (const locale of P.LOCALE_ORDER) {
-      assert.equal(row.locales[locale].published, isPilot(row, locale), `${row.id} ${locale}`);
-      if (isPilot(row, locale)) assert.ok(P.hasCopy(row.locales[locale]), `${row.id} ${locale}`);
+      assert.equal(row.locales[locale].published, isPublished(row, locale), `${row.id} ${locale}`);
+      if (isPublished(row, locale)) { count++; assert.ok(P.hasCopy(row.locales[locale]), `${row.id} ${locale}`); }
       else assert.equal(row.locales[locale].copy, '', `${row.id} ${locale}`);
     }
   }
+  assert.equal(count, 90);
 });
 
 test('hub paths match PRINTABLES_PATHS in build-locales.js', () => {
@@ -228,12 +234,12 @@ test('preview: pilot writes 30 pages plus a contact sheet that links them all', 
   assert.match(contact, /noindex,nofollow/);
 });
 
-test('preview: rows without copy show a visible COPY PENDING, pilot rows do not', () => {
-  const pending = sheetPages(readPreview({ locales: ['en', 'de'], categories: ['fruits'] }).pages);
-  assert.equal(pending.length, 10);
+test('preview: rows without copy show a visible COPY PENDING, published rows do not', () => {
+  const pending = sheetPages(readPreview({ locales: COPY_LOCALES, categories: ['halloween'] }).pages);
+  assert.equal(pending.length, 15);
   for (const [rel, html] of pending) assert.ok(visibleText(html).includes('COPY PENDING'), rel);
-  const written = sheetPages(readPreview({ locales: ['en', 'de'], categories: PILOT_CATEGORIES }).pages);
-  assert.equal(written.length, 30);
+  const written = sheetPages(readPreview({ locales: COPY_LOCALES, categories: REGULAR_CATEGORIES }).pages);
+  assert.equal(written.length, 90);
   for (const [rel, html] of written) assert.ok(!html.includes('COPY PENDING'), rel);
 });
 
@@ -356,7 +362,7 @@ test('hreflang is reciprocal and points only at generated pages; canonical is se
   }
 });
 
-test('pilot hreflang references en and de only', () => {
+test('an en+de preview build references en and de only', () => {
   const { pages } = ALL_PILOT();
   for (const [rel, html] of sheetPages(pages)) {
     assert.deepEqual(hreflangs(html).map((l) => l.lang), ['en', 'de', 'x-default'], rel);
@@ -444,13 +450,14 @@ test('all S locales have the same keys, and appName is the Play title', () => {
   }
 });
 
-// ---------------------------------------------------------------- pilot copy
+// ---------------------------------------------------------------- per-sheet copy
 
-function pilotCopies() {
+// Every written copy: the pilot and batch 2, in en, de and es.
+function publishedCopies() {
   const out = [];
   for (const row of registry()) {
-    if (!PILOT_CATEGORIES.includes(row.category)) continue;
-    for (const locale of PILOT_LOCALES) {
+    for (const locale of COPY_LOCALES) {
+      if (!isPublished(row, locale)) continue;
       const c = row.locales[locale].copy;
       out.push({ row, locale, copy: c, text: [c.intro, c.tracingTips, ...c.activityIdeas].join(' ') });
     }
@@ -458,9 +465,9 @@ function pilotCopies() {
   return out;
 }
 
-test('pilot copy: 30 pages within 100 to 220 words, with 2 or 3 ideas each', () => {
-  const copies = pilotCopies();
-  assert.equal(copies.length, 30);
+test('copy: 90 pages within 100 to 220 words, with 2 or 3 ideas each', () => {
+  const copies = publishedCopies();
+  assert.equal(copies.length, 90);
   for (const { row, locale, copy, text } of copies) {
     const n = P.copyWordCount(copy);
     assert.equal(n, text.trim().split(/\s+/).length);
@@ -469,8 +476,8 @@ test('pilot copy: 30 pages within 100 to 220 words, with 2 or 3 ideas each', () 
   }
 });
 
-test('pilot copy: names both of the sheet\'s own words as whole words', () => {
-  for (const { row, locale, text } of pilotCopies()) {
+test('copy: names both of the sheet\'s own words as whole words', () => {
+  for (const { row, locale, text } of publishedCopies()) {
     for (const word of row.locales[locale].words) {
       const re = new RegExp(`(?<!\\p{L})${word}(?!\\p{L})`, 'iu');
       assert.match(text, re, `${row.id} ${locale}: ${word}`);
@@ -478,16 +485,16 @@ test('pilot copy: names both of the sheet\'s own words as whole words', () => {
   }
 });
 
-test('pilot copy: near-duplicate guard, word 3-gram Jaccard below 0.35 in each locale', () => {
+test('copy: near-duplicate guard, word 3-gram Jaccard below 0.35 in each locale', () => {
   const grams = (text) => {
     const w = text.toLocaleLowerCase().match(/[\p{L}\p{N}]+/gu);
     const s = new Set();
     for (let i = 0; i + 2 < w.length; i++) s.add(w.slice(i, i + 3).join(' '));
     return s;
   };
-  for (const locale of PILOT_LOCALES) {
-    const items = pilotCopies().filter((c) => c.locale === locale).map((c) => ({ id: c.row.id, g: grams(c.text) }));
-    assert.equal(items.length, 15);
+  for (const locale of COPY_LOCALES) {
+    const items = publishedCopies().filter((c) => c.locale === locale).map((c) => ({ id: c.row.id, g: grams(c.text) }));
+    assert.equal(items.length, 30);
     let top = { v: 0 };
     for (let i = 0; i < items.length; i++) {
       for (let j = i + 1; j < items.length; j++) {
@@ -501,50 +508,58 @@ test('pilot copy: near-duplicate guard, word 3-gram Jaccard below 0.35 in each l
   }
 });
 
-test('pilot copy: no banned terms, efficacy claims or emoji; app named at most once', () => {
-  const banned = [/memory/i, /gedächtnis/i, /completely free/i, /komplett kostenlos/i, /völlig kostenlos/i, /will learn/i, /wird lernen/i, /lernt schnell/i, /master/i, /guarantee/i, /garantiert/i, /improve/i, /verbesser/i, /beherrsch/i, /\p{Extended_Pictographic}/u];
-  for (const { row, locale, text } of pilotCopies()) {
+test('copy: no banned terms, efficacy claims or emoji; app named at most once', () => {
+  const banned = [/memory/i, /memor/i, /gedächtnis/i, /completely free/i, /komplett kostenlos/i, /völlig kostenlos/i, /completamente gratis/i, /totalmente gratis/i, /completamente gratuit/i, /totalmente gratuit/i, /will learn/i, /wird lernen/i, /lernt schnell/i, /aprender[áa]n?\b/i, /master/i, /guarantee/i, /garantiert/i, /garantiza/i, /improve/i, /verbesser/i, /mejora/i, /beherrsch/i, /domina/i, /\p{Extended_Pictographic}/u];
+  for (const { row, locale, text } of publishedCopies()) {
     for (const re of banned) assert.ok(!re.test(text), `${row.id} ${locale}: ${re}`);
     assert.ok(text.split('Flip & Learn').length - 1 <= 1, `${row.id} ${locale}: app named more than once`);
     if (text.includes('Flip & Learn')) assert.ok(text.includes(APP_TITLES[locale]), `${row.id} ${locale}`);
   }
 });
 
-test('pilot copy: German register is Sie, with no du forms', () => {
+test('copy: German register is Sie, with no du forms', () => {
   const du = /(?<!\p{L})(du|dein|deine|deinem|deinen|deiner|dir|dich)(?!\p{L})/iu;
-  for (const { row, locale, text } of pilotCopies()) {
+  for (const { row, locale, text } of publishedCopies()) {
     if (locale === 'de') assert.ok(!du.test(text), `${row.id}: ${du.exec(text)}`);
   }
 });
 
-test('copy review lists all 30 pilot copies grouped by sheet, EN and DE side by side', () => {
-  const md = P.renderCopyReview(registry(), { locales: PILOT_LOCALES, categories: PILOT_CATEGORIES });
-  assert.equal((md.match(/^## /gm) || []).length, 15);
-  assert.equal((md.match(/^\| \| EN \(\d+ words\) \| DE \(\d+ words\) \|$/gm) || []).length, 15);
-  for (const { copy } of pilotCopies()) assert.ok(md.includes(copy.intro));
+test('copy: Spanish register is tú, as on the ES hub, with no usted forms', () => {
+  const usted = /(?<!\p{L})(usted|ustedes|su hijo|su hija|sus hijos|imprima|descargue|coloree|cuente|busque|repase|dibuje)(?!\p{L})/iu;
+  const es = publishedCopies().filter((c) => c.locale === 'es');
+  assert.equal(es.length, 30);
+  for (const { row, text } of es) assert.ok(!usted.test(text), `${row.id}: ${usted.exec(text)}`);
+  assert.ok(/tu hijo/i.test(readHub('es')), 'the ES hub itself uses tú');
 });
 
-test('pilot copy: no German-style respellings of English words on DE pages', () => {
+test('copy review lists all 90 copies grouped by sheet, EN, DE and ES side by side', () => {
+  const md = P.renderCopyReview(registry(), { locales: COPY_LOCALES, categories: REGULAR_CATEGORIES });
+  assert.equal((md.match(/^## /gm) || []).length, 30);
+  assert.equal((md.match(/^\| \| EN \(\d+ words\) \| DE \(\d+ words\) \| ES \(\d+ words\) \|$/gm) || []).length, 30);
+  for (const { copy } of publishedCopies()) assert.ok(md.includes(copy.intro));
+});
+
+test('copy: no German-style respellings of English words on DE pages', () => {
   const words = 'faiw|äit|nain|wann|tu|tri|for|siks|sewen|tän|dack';
   const re = new RegExp('(?:„|klingt[^.]{0,40}?\\s|ausgesprochen[^.]{0,40}?\\s|wie\\s+)(?:' + words + ')(?!\\p{L})', 'iu');
-  for (const { row, locale, text } of pilotCopies()) {
+  for (const { row, locale, text } of publishedCopies()) {
     if (locale === 'de') assert.ok(!re.test(text), row.id + ': ' + re.exec(text));
   }
 });
 
-test('pilot copy: no quoted respellings of German words on EN pages', () => {
+test('copy: no quoted respellings of German words on EN pages', () => {
   const hyphenated = /\p{L}+-\p{L}+/u; // Checked inside each quoted pair, so "High-five" outside quotes is fine.
   const known = /"(hoont|shvine|ines|tsvy|tsayn|dry|feer|zeks|noyn)"/i;
-  for (const { row, locale, text } of pilotCopies()) {
+  for (const { row, locale, text } of publishedCopies()) {
     if (locale !== 'en') continue;
     for (const [quoted] of text.matchAll(/"[^"]*"/g)) assert.ok(!hyphenated.test(quoted), row.id + ': ' + quoted);
     assert.ok(!known.test(text), row.id + ': ' + known.exec(text));
   }
 });
 
-test('pilot copy: no unsourced generalisations about children', () => {
-  const re = /viele kinder|vielen kindern|kinder lieben|die meisten kinder|most kids|most children|many kids|many children|children love|kids love/i;
-  for (const { row, locale, text } of pilotCopies()) assert.ok(!re.test(text), row.id + ' ' + locale + ': ' + re.exec(text));
+test('copy: no unsourced generalisations about children', () => {
+  const re = /viele kinder|vielen kindern|kinder lieben|die meisten kinder|most kids|most children|many kids|many children|children love|kids love|muchos niños|la mayoría de los niños|todos los niños|a los niños les encanta|los niños suelen/i;
+  for (const { row, locale, text } of publishedCopies()) assert.ok(!re.test(text), row.id + ' ' + locale + ': ' + re.exec(text));
 });
 
 // ---------------------------------------------------------------- live pilot
@@ -566,7 +581,7 @@ function publishedPages() {
 
 test('live pages: one at the real path for every published page, and no orphans', () => {
   const published = publishedPages().map((p) => p.path).sort();
-  assert.equal(published.length, 30);
+  assert.equal(published.length, 90);
   const found = [];
   for (const locale of P.LOCALE_ORDER) {
     const hubDir = path.join(ROOT, P.HUB_PATHS[locale]);
@@ -588,8 +603,7 @@ test('live pages: indexable, with beacon, consent, hreflang, self canonical and 
     assert.ok(!html.includes(P.PREVIEW_DIR), p + ' preview path');
     assert.equal(canonical(html), SITE + p);
     assert.deepEqual(hreflangs(html), [
-      { lang: 'en', href: SITE + pagePath('en', row.locales.en) },
-      { lang: 'de', href: SITE + pagePath('de', row.locales.de) },
+      ...publishedLocales(row).map((l) => ({ lang: l, href: SITE + pagePath(l, row.locales[l]) })),
       { lang: 'x-default', href: SITE + pagePath('en', row.locales.en) },
     ], p);
     assert.ok(html.includes('href="' + entry.pdf + '"'), p + ' pdf');
@@ -600,7 +614,7 @@ test('live pages: indexable, with beacon, consent, hreflang, self canonical and 
   }
 });
 
-test('sitemap: exactly the 30 sheet URLs, with reciprocal alternates and x-default', () => {
+test('sitemap: exactly the 90 sheet URLs, with reciprocal alternates and x-default', () => {
   const blocks = readRoot('sitemap.xml').match(/<url>[\s\S]*?<\/url>/g);
   const sheets = new Map();
   for (const b of blocks) {
@@ -608,14 +622,15 @@ test('sitemap: exactly the 30 sheet URLs, with reciprocal alternates and x-defau
     if (SHEET_URL.test(loc)) sheets.set(loc, b);
   }
   const pages = publishedPages();
+  assert.equal(pages.length, 90);
   assert.deepEqual([...sheets.keys()].sort(), pages.map((p) => SITE + p.path).sort());
   const alternates = (b) => [...b.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => [m[1], m[2]]);
   for (const { row, path: p } of pages) {
     const b = sheets.get(SITE + p);
     assert.match(b, /<changefreq>monthly<\/changefreq>\s*<priority>0\.6<\/priority>/, p);
     const en = SITE + pagePath('en', row.locales.en);
-    const de = SITE + pagePath('de', row.locales.de);
-    assert.deepEqual(alternates(b), [['en', en], ['de', de], ['x-default', en]], p);
+    const expected = publishedLocales(row).map((l) => [l, SITE + pagePath(l, row.locales[l])]);
+    assert.deepEqual(alternates(b), [...expected, ['x-default', en]], p);
   }
   for (const row of registry()) {
     for (const locale of P.LOCALE_ORDER) {
@@ -624,8 +639,134 @@ test('sitemap: exactly the 30 sheet URLs, with reciprocal alternates and x-defau
   }
 });
 
-test('hubs: pilot cards link to existing sheet pages and keep the PDF download', () => {
-  for (const locale of ['en', 'de']) {
+// ---------------------------------------------------------------- pronunciation respellings
+
+// Pages never spell out a sound ("ee", "ch", KAT-seh). A quoted segment may only be one of the
+// sheet's own words, alone or as a comma list (Say "vier, four"), or a reviewed exception below.
+const QUOTE_PAIRS = /"([^"]*)"|„([^“”"]*)[“”"]|“([^”]*)”|«([^»]*)»|‘([^’]*)’/g;
+const QUOTE_EXCEPTIONS = {
+  'animals-01 en': ['across, slant, across'], // The stroke path of Z, not a sound.
+  'animals-04 de': ['quak'], // The duck's call, said while waddling; not a respelling of a word.
+};
+function quotedSoundSpellings(text, words, exceptions = []) {
+  const allowed = new Set(words.map((w) => w.toLowerCase()));
+  const bad = [];
+  for (const m of text.matchAll(QUOTE_PAIRS)) {
+    const inner = m.slice(1).find((g) => g !== undefined).trim();
+    if (exceptions.includes(inner)) continue;
+    const parts = inner.toLowerCase().split(/\s*,\s*/);
+    if (!parts.every((part) => allowed.has(part))) bad.push(m[0]);
+  }
+  return bad;
+}
+
+test('respellings: the checker catches quoted sound spellings and allows quoted sheet words', () => {
+  const words = ['Acht', 'Eight'];
+  for (const text of ['Say "ee" with rounded lips.', 'The German "ch" sound.', 'It sounds like "KAT-seh".', 'Sag „oo“ dazu.', 'Di «ei».', 'Say "aht".']) {
+    assert.ok(quotedSoundSpellings(text, words).length > 0, text);
+  }
+  for (const text of ['Say "acht" and "eight".', 'Dabei „acht, eight“ sagen.', 'No quotes at all.']) {
+    assert.deepEqual(quotedSoundSpellings(text, words), [], text);
+  }
+});
+
+test('respellings: no page copy, cta override or shared string spells out a sound', () => {
+  let checked = 0;
+  for (const row of registry()) {
+    for (const locale of COPY_LOCALES) {
+      const e = row.locales[locale];
+      if (!e.published) continue;
+      const words = [...row.locales.en.words, ...row.locales.de.words, ...row.locales.es.words];
+      const parts = [e.copy.intro, e.copy.tracingTips, ...e.copy.activityIdeas];
+      if (e.cta) parts.push(e.cta.heading, e.cta.text);
+      for (const text of parts) {
+        checked++;
+        assert.deepEqual(quotedSoundSpellings(text, words, QUOTE_EXCEPTIONS[`${row.id} ${locale}`] || []), [], `${row.id} ${locale}: ${text}`);
+      }
+    }
+  }
+  assert.ok(checked > 90 * 4, String(checked));
+  for (const locale of COPY_LOCALES) {
+    for (const [k, v] of Object.entries(S[locale])) {
+      if (typeof v === 'string') assert.deepEqual(quotedSoundSpellings(v, []), [], `${locale}.${k}`);
+    }
+  }
+});
+
+// ---------------------------------------------------------------- pictures that differ
+
+// Checked against 300 dpi renders of every published sheet: on these the two pictures are not
+// an identical pair. The cloud sheets show a plain cloud and a rain cloud; the number sheets show
+// a digit and that many apples. Listed here so the flag in sheets.json cannot drift silently.
+const DIFFERENT_PICTURES = ['nature-04', ...Array.from({ length: 10 }, (_, i) => `numbers-${String(i + 1).padStart(2, '0')}`)];
+
+test('pictures: picturesIdentical:false marks exactly the sheets whose two pictures differ', () => {
+  const marked = [];
+  for (const row of registry()) {
+    for (const locale of P.LOCALE_ORDER) {
+      const e = row.locales[locale];
+      if ('picturesIdentical' in e) {
+        assert.equal(e.picturesIdentical, false, `${row.id} ${locale}: only false is used; absent means identical`);
+        marked.push(`${row.id} ${locale}`);
+      }
+      if ('cta' in e) assert.equal(e.picturesIdentical, false, `${row.id} ${locale}: a cta override belongs to a marked sheet`);
+    }
+  }
+  const expected = DIFFERENT_PICTURES.flatMap((id) => COPY_LOCALES.map((l) => `${id} ${l}`));
+  assert.deepEqual(marked.sort(), expected.sort());
+  assert.equal(marked.length, 33);
+});
+
+test('pictures: a sheet whose pictures differ never uses the shared same-pictures text', () => {
+  let flagged = 0;
+  let shared = 0;
+  for (const { row, locale, entry, path: p } of publishedPages()) {
+    const text = visibleText(readRoot(p.slice(1) + 'index.html'));
+    const sharedText = S[locale].ctaText.replace('{app}', APP_TITLES[locale]);
+    if (entry.picturesIdentical === false) {
+      flagged++;
+      assert.ok(P.hasOwnCta(entry), `${row.id} ${locale} has no cta override`);
+      assert.ok(!text.includes(sharedText), `${row.id} ${locale} uses the shared ctaText`);
+      assert.ok(!text.includes(S[locale].ctaHeading), `${row.id} ${locale} uses the shared ctaHeading`);
+      assert.ok(text.includes(entry.cta.heading) && text.includes(entry.cta.text.replace('{app}', APP_TITLES[locale])), `${row.id} ${locale}`);
+    } else {
+      shared++;
+      assert.ok(text.includes(sharedText), `${row.id} ${locale} lost the shared ctaText`);
+    }
+  }
+  assert.deepEqual([flagged, shared], [33, 57]);
+});
+
+test('pictures: the build refuses a marked sheet without its own cta', () => {
+  const rows = withPublished('nature-04', 'en', SAMPLE_COPY);
+  const e = rows.find((r) => r.id === 'nature-04').locales.en;
+  const cta = e.cta;
+  delete e.cta;
+  assert.throws(() => P.buildPublished({ root: ROOT, outRoot: tmp(), registry: rows }), /nature-04\/en is marked picturesIdentical:false but has no cta override/);
+  e.cta = cta;
+  const out = tmp();
+  const [rel] = P.buildPublished({ root: ROOT, outRoot: out, registry: rows });
+  assert.ok(visibleText(fs.readFileSync(path.join(out, rel), 'utf8')).includes(cta.heading));
+});
+
+test('pictures: override copy keeps the register and the rules', () => {
+  const du = /(?<!\p{L})(du|dein|deine|deinem|deinen|deiner|dir|dich)(?!\p{L})/iu;
+  const usted = /(?<!\p{L})(usted|ustedes|su hijo|su hija|sus hijos|imprima|descargue|coloree|busque)(?!\p{L})/iu;
+  for (const row of registry()) {
+    for (const locale of COPY_LOCALES) {
+      const c = row.locales[locale].cta;
+      if (!c) continue;
+      const text = `${c.heading} ${c.text}`;
+      assert.ok(c.text.includes('{app}'), `${row.id} ${locale}`);
+      assert.ok(!/memor|gedächtnis|completely free|komplett kostenlos|völlig kostenlos|completamente gratis|totalmente gratis/i.test(text), `${row.id} ${locale}`);
+      if (locale === 'de') assert.ok(!du.test(text), `${row.id}: ${du.exec(text)}`);
+      if (locale === 'es') assert.ok(!usted.test(text), `${row.id}: ${usted.exec(text)}`);
+    }
+  }
+});
+
+test('hubs: published cards link to existing sheet pages and keep the PDF download', () => {
+  for (const locale of COPY_LOCALES) {
     const html = readHub(locale);
     for (const row of registry()) {
       const e = row.locales[locale];
@@ -641,26 +782,26 @@ test('hubs: pilot cards link to existing sheet pages and keep the PDF download',
   }
 });
 
-test('hubs: ItemList uses sheet URLs for the pilot, PDFs for the other 20, and the count matches', () => {
-  for (const locale of ['en', 'de']) {
+test('hubs: ItemList uses sheet URLs for the 30 published sheets, PDFs for the 5 Halloween ones, and the count matches', () => {
+  for (const locale of COPY_LOCALES) {
     const list = jsonLd(readHub(locale))[0].mainEntity;
     assert.equal(list.numberOfItems, 35);
     assert.equal(list.itemListElement.length, 35);
     const urls = list.itemListElement.map((i) => i.url);
     for (const row of registry()) {
       const e = row.locales[locale];
-      assert.ok(urls.includes(SITE + (isPilot(row, locale) ? pagePath(locale, e) : e.pdf)), row.id + ' ' + locale);
+      assert.ok(urls.includes(SITE + (isPublished(row, locale) ? pagePath(locale, e) : e.pdf)), row.id + ' ' + locale);
     }
-    assert.equal(urls.filter((u) => u.endsWith('.pdf')).length, 20, locale);
-    assert.equal(urls.filter((u) => SHEET_URL.test(u)).length, 15, locale);
+    assert.equal(urls.filter((u) => u.endsWith('.pdf')).length, 5, locale);
+    assert.equal(urls.filter((u) => SHEET_URL.test(u)).length, 30, locale);
     for (const u of urls.filter((v) => SHEET_URL.test(v))) {
       assert.ok(fs.existsSync(path.join(ROOT, new URL(u).pathname, 'index.html')), u);
     }
   }
 });
 
-test('RO and ES hubs have no sheet links and keep all 35 PDF URLs', () => {
-  for (const locale of ['ro', 'es']) {
+test('RO hub has no sheet links and keeps all 35 PDF URLs', () => {
+  for (const locale of ['ro']) {
     const html = readHub(locale);
     assert.ok(!html.includes('class="sheet-link"'), locale);
     const list = jsonLd(html)[0].mainEntity;
