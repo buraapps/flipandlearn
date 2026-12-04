@@ -1311,6 +1311,7 @@ ${privacyWebsiteXDefault}
     'hu/blog/betuk-tanulasa-gyerekeknek/',
     'ro/blog/engleza-pentru-copii/',
     'hu/blog/angol-tanulas-gyerekeknek/',
+    'en/blog/counting-games-for-kids/',
   ].map(slug => `  <url>
     <loc>${SITE}/${slug}</loc>
     <lastmod>${today}</lastmod>
