@@ -1312,6 +1312,7 @@ ${privacyWebsiteXDefault}
     'ro/blog/engleza-pentru-copii/',
     'hu/blog/angol-tanulas-gyerekeknek/',
     'en/blog/counting-games-for-kids/',
+    'de/blog/zahlen-lernen-kinder/',
   ].map(slug => `  <url>
     <loc>${SITE}/${slug}</loc>
     <lastmod>${today}</lastmod>
