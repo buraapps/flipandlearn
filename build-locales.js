@@ -1314,6 +1314,7 @@ ${privacyWebsiteXDefault}
     'en/blog/counting-games-for-kids/',
     'de/blog/zahlen-lernen-kinder/',
     'ro/blog/invatarea-numerelor-copii/',
+    'hu/blog/szamok-tanulasa-gyerekeknek/',
   ].map(slug => `  <url>
     <loc>${SITE}/${slug}</loc>
     <lastmod>${today}</lastmod>
