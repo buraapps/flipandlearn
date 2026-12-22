@@ -587,12 +587,12 @@ own schedule, not ours; re-check them whenever an article's "checked on" date is
 | `ro/blog/invatarea-alfabetului-copii/index.html` | LetraKid full version 19,99 lei (twice) | 27 Nov 2026 |
 | `ro/blog/engleza-pentru-copii/index.html` | Lingokids subscriptions 34,99 to 439,99 lei (twice) | 27 Nov 2026 |
 | `hu/blog/angol-tanulas-gyerekeknek/index.html` | Lingokids 2690 Ft to 16 490 Ft (twice) | 27 Nov 2026 |
-| `es/blog/juegos-del-abecedario-para-ninos/index.html` | LetraKid «Versión completa» 4,99 € (twice); ABC Aprender a leer para niños «Versión Completa del juego» 2,99 € (twice). Written with `&nbsp;`, so search for `4,99` | 22 Dec 2026 |
-| `es/blog/aprender-numeros-ninos/index.html` | Kahoot!: Números de DragonBox subscriptions 6,99 € to 39,99 € (table) and 6,99 € / 39,99 € (app section); Aprender números para niños (Bimi Boo) «Versión completa» 7,99 € (twice). Written with `&nbsp;` | 22 Dec 2026 |
+| `es/blog/juegos-del-abecedario-para-ninos/index.html` | LetraKid «Versión completa» 4,99 € (twice). Written with `&nbsp;`, so search for `4,99` | 22 Dec 2026 |
+| `es/blog/aprender-numeros-ninos/index.html` | Kahoot!: Números de DragonBox subscriptions 6,99 € to 39,99 € (table) and 6,99 € / 39,99 € (app section). Written with `&nbsp;` | 22 Dec 2026 |
 | `es/blog/ingles-para-ninos/index.html` | Lingokids subscriptions 8,99 € to 89,99 € (twice); Studycat lessons 2,99 € and packs up to 17,99 € (twice) | 22 Dec 2026 |
 | `fr/blog/applications-gratuites-enfants/index.html` | ANTON-Plus 7,99 € to 49,99 €; Lingokids subscriptions 14,99 € to 89,99 € | 22 Dec 2026 |
 | `fr/blog/apprendre-alphabet-enfant/index.html` | LetraKid « La version complète » 4,99 € (twice); J'écris en cursive 9,99 € and 2,49 € a month; ANTON-Plus 7,99 € to 49,99 € | 22 Dec 2026 |
-| `fr/blog/apprendre-les-chiffres-enfant/index.html` | Kahoot! Nombres de DragonBox 6,99 € to 39,99 € (table) and 6,99 € / 39,99 € (app section); Jeux de nombres pour bébés (Bimi Boo) « Version complète » 8,99 € (twice) | 22 Dec 2026 |
+| `fr/blog/apprendre-les-chiffres-enfant/index.html` | Kahoot! Nombres de DragonBox 6,99 € to 39,99 € (table) and 6,99 € par mois / 39,99 € par an (app section) | 22 Dec 2026 |
 | `fr/blog/anglais-pour-enfants/index.html` | Lingokids subscriptions 14,99 € to 89,99 € (twice); Holy Owly subscriptions 9,99 € to 95,99 € (twice) | 22 Dec 2026 |
 
 ### 5. Not site copy
