@@ -1320,6 +1320,7 @@ ${privacyWebsiteXDefault}
     'fr/blog/applications-gratuites-enfants/',
     'fr/blog/apprendre-alphabet-enfant/',
     'fr/blog/apprendre-les-chiffres-enfant/',
+    'es/blog/ingles-para-ninos/',
   ].map(slug => `  <url>
     <loc>${SITE}/${slug}</loc>
     <lastmod>${today}</lastmod>

@@ -545,6 +545,7 @@ Hand-written pages: edit each file.
 | `hu/blog/ingyenes-gyerekjatekok/index.html` | `2,99 €-s` once |
 | `hu/blog/angol-tanulas-gyerekeknek/index.html` | `2,99 €-s` four times (table row, app section, FAQ JSON-LD, visible FAQ) |
 | `es/blog/apps-gratis-para-ninos/index.html` | `2,99 €` / `2,99&nbsp;€` four times (FAQ JSON-LD, list, closing paragraph, visible FAQ). Some use `&nbsp;`, so search for `2,99` rather than `2,99 €` |
+| `es/blog/ingles-para-ninos/index.html` | `2,99&nbsp;€` four times (table row, app section, FAQ JSON-LD, visible FAQ) |
 | `fr/blog/applications-gratuites-enfants/index.html` | `2,99 €` four times (FAQ JSON-LD, list, closing paragraph, visible FAQ). French pages write the no-break space as the character U+00A0, not `&nbsp;`, so search for `2,99` |
 | `flipandlearn_promo.html` | "Full version €2.99 one-time" (`.price-note`). Not in the sitemap |
 
@@ -587,6 +588,7 @@ own schedule, not ours; re-check them whenever an article's "checked on" date is
 | `hu/blog/angol-tanulas-gyerekeknek/index.html` | Lingokids 2690 Ft to 16 490 Ft (twice) | 27 Nov 2026 |
 | `es/blog/juegos-del-abecedario-para-ninos/index.html` | LetraKid «Versión completa» 4,99 € (twice); ABC Aprender a leer para niños «Versión Completa del juego» 2,99 € (twice). Written with `&nbsp;`, so search for `4,99` | 22 Dec 2026 |
 | `es/blog/aprender-numeros-ninos/index.html` | Kahoot!: Números de DragonBox subscriptions 6,99 € to 39,99 € (table) and 6,99 € / 39,99 € (app section); Aprender números para niños (Bimi Boo) «Versión completa» 7,99 € (twice). Written with `&nbsp;` | 22 Dec 2026 |
+| `es/blog/ingles-para-ninos/index.html` | Lingokids subscriptions 8,99 € to 89,99 € (twice); Studycat lessons 2,99 € and packs up to 17,99 € (twice) | 22 Dec 2026 |
 | `fr/blog/applications-gratuites-enfants/index.html` | ANTON-Plus 7,99 € to 49,99 €; Lingokids subscriptions 14,99 € to 89,99 € | 22 Dec 2026 |
 | `fr/blog/apprendre-alphabet-enfant/index.html` | LetraKid « La version complète » 4,99 € (twice); J'écris en cursive 9,99 € and 2,49 € a month; ANTON-Plus 7,99 € to 49,99 € | 22 Dec 2026 |
 | `fr/blog/apprendre-les-chiffres-enfant/index.html` | Kahoot! Nombres de DragonBox 6,99 € to 39,99 € (table) and 6,99 € / 39,99 € (app section); Jeux de nombres pour bébés (Bimi Boo) « Version complète » 8,99 € (twice) | 22 Dec 2026 |
