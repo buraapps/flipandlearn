@@ -1315,6 +1315,7 @@ ${privacyWebsiteXDefault}
     'de/blog/zahlen-lernen-kinder/',
     'ro/blog/invatarea-numerelor-copii/',
     'hu/blog/szamok-tanulasa-gyerekeknek/',
+    'es/blog/juegos-del-abecedario-para-ninos/',
   ].map(slug => `  <url>
     <loc>${SITE}/${slug}</loc>
     <lastmod>${today}</lastmod>

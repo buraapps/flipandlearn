@@ -566,7 +566,7 @@ Everything"). Apple sets these per storefront; they can move without the euro pr
 |---|---|
 | `abc/index.html`, `123/index.html` and the 30 `/<loc>/` pages of each, `MobileApplication` JSON-LD | `"price": "0"`, `priceCurrency` EUR. Written by `appJsonLd()` in `build-locales.js`; documented under "ABC: structured data" above |
 | `abc-strings.js` (`abc.chip.free`, `abc.chip.iap`, `abc.meta.desc`, `abc.safe.iap.*`, `abc.parents.p2`), `123-strings.js`, `family-strings.js` (`family.facts`, `family.num.facts`) | "Free", "No in-app purchases" in words. No number, but these change if either app ever gets a price |
-| The four ABC blog articles (`en/blog/alphabet-games-for-kids/`, `de/blog/buchstaben-lernen-kinder/`, `ro/blog/invatarea-alfabetului-copii/`, `hu/blog/betuk-tanulasa-gyerekeknek/`) | ABC described as free with no in-app purchases, in the comparison table, the app section and the FAQ (JSON-LD and visible) |
+| The ABC blog articles (`en/blog/alphabet-games-for-kids/`, `de/blog/buchstaben-lernen-kinder/`, `ro/blog/invatarea-alfabetului-copii/`, `hu/blog/betuk-tanulasa-gyerekeknek/`, `es/blog/juegos-del-abecedario-para-ninos/`) | ABC described as free with no in-app purchases, in the comparison table, the app section and the FAQ (JSON-LD and visible) |
 
 ### 4. Other apps' prices quoted in blog articles
 
@@ -582,6 +582,7 @@ own schedule, not ours; re-check them whenever an article's "checked on" date is
 | `ro/blog/invatarea-alfabetului-copii/index.html` | LetraKid full version 19,99 lei (twice) | 27 Nov 2026 |
 | `ro/blog/engleza-pentru-copii/index.html` | Lingokids subscriptions 34,99 to 439,99 lei (twice) | 27 Nov 2026 |
 | `hu/blog/angol-tanulas-gyerekeknek/index.html` | Lingokids 2690 Ft to 16 490 Ft (twice) | 27 Nov 2026 |
+| `es/blog/juegos-del-abecedario-para-ninos/index.html` | LetraKid «Versión completa» 4,99 € (twice); ABC Aprender a leer para niños «Versión Completa del juego» 2,99 € (twice). Written with `&nbsp;`, so search for `4,99` | 22 Dec 2026 |
 
 ### 5. Not site copy
 
