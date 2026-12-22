@@ -494,7 +494,8 @@ today's date on the 32 sitemap URLs.
 ## Price record: where a price appears in site copy
 
 A checklist for a price change. It records where prices are; it is not a source of truth for
-what they should be. Last compiled 2026-11-27 on branch `blog/overnight-2026-11-28`.
+what they should be. Last compiled 2026-11-27 on branch `blog/overnight-2026-11-28`; the
+`de/blog/kostenlose-kinderspiele/` rows were recounted on 2026-12-22.
 
 **How this list was made.** Every git-tracked text file (269 of 672 tracked files; images,
 PDFs, fonts and video were not searched, nor were untracked files) was searched for: `€` and
@@ -537,7 +538,7 @@ Hand-written pages: edit each file.
 | `hu/blog/index.html` | `2,99 €-s`, end CTA |
 | `es/blog/index.html` | `2,99&nbsp;€`, end CTA |
 | `fr/blog/index.html` | `2,99 €` (with U+00A0), end CTA |
-| `de/blog/kostenlose-kinderspiele/index.html` | `2,99 €` three times |
+| `de/blog/kostenlose-kinderspiele/index.html` | `2,99 €` five times (FAQ JSON-LD, table row in "Unsere eigenen Apps", app paragraph, the "kostenlos" list, visible FAQ) |
 | `de/blog/englisch-lernen-kinder/index.html` | `2,99 €` once |
 | `de/blog/kinder-apps-ohne-werbung/index.html` | `2,99 €` four times (table row, app section, FAQ JSON-LD, visible FAQ) |
 | `ro/blog/aplicatii-gratuite-copii/index.html` | `2,99 €` once |
@@ -581,6 +582,7 @@ own schedule, not ours; re-check them whenever an article's "checked on" date is
 | File | Prices quoted | Checked on |
 |---|---|---|
 | `de/blog/kinder-apps-ohne-werbung/index.html` | Sago Mini School 7,99 € to 59,99 €; Fiete KidsKlub 7,99 € / 39,99 €; ANTON Plus 7,99 € to 49,99 €; Kleiner Fuchs Tierarzt 4,99 € (App Store), 3,99 € (Google Play) | 2 Nov 2026 |
+| `de/blog/kostenlose-kinderspiele/index.html` | ANTON-Plus 7,99 € to 49,99 € (table row and the "kostenlos" list) | 22 Dec 2026 |
 | `de/blog/buchstaben-lernen-kinder/index.html` | ANTON-Plus 7,99 € to 49,99 €; LetraKid full version 4,99 € (twice) | 27 Nov 2026 |
 | `es/blog/apps-gratis-para-ninos/index.html` | "Hazte Premium" 6,99 €; subscriptions 8,99 € to 89,99 € | 13 Nov 2026 |
 | `en/blog/alphabet-games-for-kids/index.html` | Endless Alphabet $8.99 (twice) | 27 Nov 2026 |
