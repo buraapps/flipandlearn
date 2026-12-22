@@ -1318,6 +1318,7 @@ ${privacyWebsiteXDefault}
     'es/blog/juegos-del-abecedario-para-ninos/',
     'es/blog/aprender-numeros-ninos/',
     'fr/blog/applications-gratuites-enfants/',
+    'fr/blog/apprendre-alphabet-enfant/',
   ].map(slug => `  <url>
     <loc>${SITE}/${slug}</loc>
     <lastmod>${today}</lastmod>
