@@ -569,7 +569,7 @@ Everything"). Apple sets these per storefront; they can move without the euro pr
 | `abc/index.html`, `123/index.html` and the 30 `/<loc>/` pages of each, `MobileApplication` JSON-LD | `"price": "0"`, `priceCurrency` EUR. Written by `appJsonLd()` in `build-locales.js`; documented under "ABC: structured data" above |
 | `abc-strings.js` (`abc.chip.free`, `abc.chip.iap`, `abc.meta.desc`, `abc.safe.iap.*`, `abc.parents.p2`), `123-strings.js`, `family-strings.js` (`family.facts`, `family.num.facts`) | "Free", "No in-app purchases" in words. No number, but these change if either app ever gets a price |
 | The ABC blog articles (`en/blog/alphabet-games-for-kids/`, `de/blog/buchstaben-lernen-kinder/`, `ro/blog/invatarea-alfabetului-copii/`, `hu/blog/betuk-tanulasa-gyerekeknek/`, `es/blog/juegos-del-abecedario-para-ninos/`, `fr/blog/apprendre-alphabet-enfant/`) | ABC described as free with no in-app purchases, in the comparison table, the app section and the FAQ (JSON-LD and visible) |
-| The 123 blog articles (`en/blog/counting-games-for-kids/`, `de/blog/zahlen-lernen-kinder/`, `ro/blog/invatarea-numerelor-copii/`, `hu/blog/szamok-tanulasa-gyerekeknek/`, `es/blog/aprender-numeros-ninos/`) | 123 described as free with no in-app purchases, in the comparison table, the app section and the FAQ (JSON-LD and visible) |
+| The 123 blog articles (`en/blog/counting-games-for-kids/`, `de/blog/zahlen-lernen-kinder/`, `ro/blog/invatarea-numerelor-copii/`, `hu/blog/szamok-tanulasa-gyerekeknek/`, `es/blog/aprender-numeros-ninos/`, `fr/blog/apprendre-les-chiffres-enfant/`) | 123 described as free with no in-app purchases, in the comparison table, the app section and the FAQ (JSON-LD and visible) |
 
 ### 4. Other apps' prices quoted in blog articles
 
@@ -589,6 +589,7 @@ own schedule, not ours; re-check them whenever an article's "checked on" date is
 | `es/blog/aprender-numeros-ninos/index.html` | Kahoot!: Números de DragonBox subscriptions 6,99 € to 39,99 € (table) and 6,99 € / 39,99 € (app section); Aprender números para niños (Bimi Boo) «Versión completa» 7,99 € (twice). Written with `&nbsp;` | 22 Dec 2026 |
 | `fr/blog/applications-gratuites-enfants/index.html` | ANTON-Plus 7,99 € to 49,99 €; Lingokids subscriptions 14,99 € to 89,99 € | 22 Dec 2026 |
 | `fr/blog/apprendre-alphabet-enfant/index.html` | LetraKid « La version complète » 4,99 € (twice); J'écris en cursive 9,99 € and 2,49 € a month; ANTON-Plus 7,99 € to 49,99 € | 22 Dec 2026 |
+| `fr/blog/apprendre-les-chiffres-enfant/index.html` | Kahoot! Nombres de DragonBox 6,99 € to 39,99 € (table) and 6,99 € / 39,99 € (app section); Jeux de nombres pour bébés (Bimi Boo) « Version complète » 8,99 € (twice) | 22 Dec 2026 |
 
 ### 5. Not site copy
 
