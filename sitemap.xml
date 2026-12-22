@@ -4834,6 +4834,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://flipandlearn.app/fr/blog/applications-gratuites-enfants/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://flipandlearn.app/en/blog/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
@@ -4859,6 +4865,12 @@
   </url>
   <url>
     <loc>https://flipandlearn.app/es/blog/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://flipandlearn.app/fr/blog/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

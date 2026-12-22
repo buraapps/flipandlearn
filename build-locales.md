@@ -536,6 +536,7 @@ Hand-written pages: edit each file.
 | `ro/blog/index.html` | `2,99 €`, end CTA |
 | `hu/blog/index.html` | `2,99 €-s`, end CTA |
 | `es/blog/index.html` | `2,99&nbsp;€`, end CTA |
+| `fr/blog/index.html` | `2,99 €` (with U+00A0), end CTA |
 | `de/blog/kostenlose-kinderspiele/index.html` | `2,99 €` three times |
 | `de/blog/englisch-lernen-kinder/index.html` | `2,99 €` once |
 | `de/blog/kinder-apps-ohne-werbung/index.html` | `2,99 €` four times (table row, app section, FAQ JSON-LD, visible FAQ) |
@@ -544,6 +545,7 @@ Hand-written pages: edit each file.
 | `hu/blog/ingyenes-gyerekjatekok/index.html` | `2,99 €-s` once |
 | `hu/blog/angol-tanulas-gyerekeknek/index.html` | `2,99 €-s` four times (table row, app section, FAQ JSON-LD, visible FAQ) |
 | `es/blog/apps-gratis-para-ninos/index.html` | `2,99 €` / `2,99&nbsp;€` four times (FAQ JSON-LD, list, closing paragraph, visible FAQ). Some use `&nbsp;`, so search for `2,99` rather than `2,99 €` |
+| `fr/blog/applications-gratuites-enfants/index.html` | `2,99 €` four times (FAQ JSON-LD, list, closing paragraph, visible FAQ). French pages write the no-break space as the character U+00A0, not `&nbsp;`, so search for `2,99` |
 | `flipandlearn_promo.html` | "Full version €2.99 one-time" (`.price-note`). Not in the sitemap |
 
 The two English blog articles (`en/blog/best-free-matching-games-kids/`,
@@ -585,6 +587,7 @@ own schedule, not ours; re-check them whenever an article's "checked on" date is
 | `hu/blog/angol-tanulas-gyerekeknek/index.html` | Lingokids 2690 Ft to 16 490 Ft (twice) | 27 Nov 2026 |
 | `es/blog/juegos-del-abecedario-para-ninos/index.html` | LetraKid «Versión completa» 4,99 € (twice); ABC Aprender a leer para niños «Versión Completa del juego» 2,99 € (twice). Written with `&nbsp;`, so search for `4,99` | 22 Dec 2026 |
 | `es/blog/aprender-numeros-ninos/index.html` | Kahoot!: Números de DragonBox subscriptions 6,99 € to 39,99 € (table) and 6,99 € / 39,99 € (app section); Aprender números para niños (Bimi Boo) «Versión completa» 7,99 € (twice). Written with `&nbsp;` | 22 Dec 2026 |
+| `fr/blog/applications-gratuites-enfants/index.html` | ANTON-Plus 7,99 € to 49,99 €; Lingokids subscriptions 14,99 € to 89,99 € | 22 Dec 2026 |
 
 ### 5. Not site copy
 

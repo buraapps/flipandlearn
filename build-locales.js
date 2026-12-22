@@ -69,7 +69,7 @@ const LOCALES = [
 // Locales that have a blog index at /{code}/blog/. Every other locale must NOT
 // render the footer blog link — it would point at a 404. Keep this in sync with
 // the blogIndexUrls array in buildSitemap().
-const BLOG_INDEX_LOCALES = new Set(['en', 'de', 'ro', 'hu', 'es']);
+const BLOG_INDEX_LOCALES = new Set(['en', 'de', 'ro', 'hu', 'es', 'fr']);
 
 // Locales that have a printables hub. Unlike the blog, the hubs do NOT share a
 // uniform slug (/en/printables/, /de/ausmalbilder/, /ro/fise-de-colorat/, /es/fichas-para-colorear/), so the path cannot be derived
@@ -1317,6 +1317,7 @@ ${privacyWebsiteXDefault}
     'hu/blog/szamok-tanulasa-gyerekeknek/',
     'es/blog/juegos-del-abecedario-para-ninos/',
     'es/blog/aprender-numeros-ninos/',
+    'fr/blog/applications-gratuites-enfants/',
   ].map(slug => `  <url>
     <loc>${SITE}/${slug}</loc>
     <lastmod>${today}</lastmod>
@@ -1333,6 +1334,7 @@ ${privacyWebsiteXDefault}
     'ro/blog/',
     'hu/blog/',
     'es/blog/',
+    'fr/blog/',
   ].map(slug => `  <url>
     <loc>${SITE}/${slug}</loc>
     <lastmod>${today}</lastmod>
