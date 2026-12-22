@@ -547,6 +547,7 @@ Hand-written pages: edit each file.
 | `es/blog/apps-gratis-para-ninos/index.html` | `2,99 €` / `2,99&nbsp;€` four times (FAQ JSON-LD, list, closing paragraph, visible FAQ). Some use `&nbsp;`, so search for `2,99` rather than `2,99 €` |
 | `es/blog/ingles-para-ninos/index.html` | `2,99&nbsp;€` four times (table row, app section, FAQ JSON-LD, visible FAQ) |
 | `fr/blog/applications-gratuites-enfants/index.html` | `2,99 €` four times (FAQ JSON-LD, list, closing paragraph, visible FAQ). French pages write the no-break space as the character U+00A0, not `&nbsp;`, so search for `2,99` |
+| `fr/blog/anglais-pour-enfants/index.html` | `2,99 €` (U+00A0) four times (table row, app section, FAQ JSON-LD, visible FAQ) |
 | `flipandlearn_promo.html` | "Full version €2.99 one-time" (`.price-note`). Not in the sitemap |
 
 The two English blog articles (`en/blog/best-free-matching-games-kids/`,
@@ -592,6 +593,7 @@ own schedule, not ours; re-check them whenever an article's "checked on" date is
 | `fr/blog/applications-gratuites-enfants/index.html` | ANTON-Plus 7,99 € to 49,99 €; Lingokids subscriptions 14,99 € to 89,99 € | 22 Dec 2026 |
 | `fr/blog/apprendre-alphabet-enfant/index.html` | LetraKid « La version complète » 4,99 € (twice); J'écris en cursive 9,99 € and 2,49 € a month; ANTON-Plus 7,99 € to 49,99 € | 22 Dec 2026 |
 | `fr/blog/apprendre-les-chiffres-enfant/index.html` | Kahoot! Nombres de DragonBox 6,99 € to 39,99 € (table) and 6,99 € / 39,99 € (app section); Jeux de nombres pour bébés (Bimi Boo) « Version complète » 8,99 € (twice) | 22 Dec 2026 |
+| `fr/blog/anglais-pour-enfants/index.html` | Lingokids subscriptions 14,99 € to 89,99 € (twice); Holy Owly subscriptions 9,99 € to 95,99 € (twice) | 22 Dec 2026 |
 
 ### 5. Not site copy
 

@@ -1321,6 +1321,7 @@ ${privacyWebsiteXDefault}
     'fr/blog/apprendre-alphabet-enfant/',
     'fr/blog/apprendre-les-chiffres-enfant/',
     'es/blog/ingles-para-ninos/',
+    'fr/blog/anglais-pour-enfants/',
   ].map(slug => `  <url>
     <loc>${SITE}/${slug}</loc>
     <lastmod>${today}</lastmod>
